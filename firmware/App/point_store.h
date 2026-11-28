@@ -22,4 +22,13 @@ void point_store_open(PointStore *, PointFlash, PointHistory *, uint32_t *series
 bool point_store_enqueue(PointStore *, ReferencePoint);
 /* One real erase OR one 64-bit program operation per call. */
 void point_store_step(PointStore *);
+/* Split the same journal algorithm into start and completion for an AO owner.
+ * The caller verifies erase/program readback before reporting success. */
+typedef struct {
+    bool erase;
+    unsigned offset;
+    uint8_t bytes[8];
+} PointStoreWork;
+bool point_store_next(const PointStore *,PointStoreWork *);
+void point_store_complete(PointStore *,bool success);
 #endif

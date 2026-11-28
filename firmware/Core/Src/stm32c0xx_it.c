@@ -168,7 +168,10 @@ void EXTI4_15_IRQHandler(void)
 
 extern UART_HandleTypeDef huart2;
 void USART2_IRQHandler(void) {
-#if defined(LAB4) && !defined(LAB4_DIAGNOSTIC)
+#ifdef LAB5
+    extern void qpc_uart_isr(void);
+    qpc_uart_isr();
+#elif defined(LAB4) && !defined(LAB4_DIAGNOSTIC)
     uint32_t entered_us=measurement_us();
     if (board_uart_irq()) rtos_uart_irq_at(entered_us);
 #else

@@ -18,6 +18,9 @@ if os.environ.get('LAB4') == '1':
     for key in ('LAB4', 'DIAGNOSTIC', 'TICK_HZ', 'RTOS_HEAP', 'STACK_CHECK', 'OPT'):
         digest.update(key.encode()+b'='+os.environ.get(key,'').encode()+b'\0')
 base = os.environ.get('LIGHTBENCH_BASE')
+if os.environ.get('LAB5') == '1':
+    digest.update(b'LAB5=1\0')
+    digest.update(b'QUEUE_TRACE='+os.environ.get('QUEUE_TRACE','').encode()+b'\0')
 if not base:
     base = subprocess.check_output(['git', '-C', str(root), 'rev-parse', '--short=7', 'HEAD'], text=True).strip()
 print(f'#define BUILD_ID "{base}-{digest.hexdigest()[:12]}"')

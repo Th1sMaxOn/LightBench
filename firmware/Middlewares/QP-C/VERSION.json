@@ -1,0 +1,18 @@
+{
+  "version": "8.1.6",
+  "commit": "1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+  "source": "https://github.com/QuantumLeaps/qpc",
+  "archive_sha256": "21a35a287bc6c9e85a7efd0694ba2c1e0b3eb696a868930780a412858ba93117",
+  "port": "freertos",
+  "license": "GPL-3.0-or-later OR LicenseRef-QL-commercial",
+  "selected_terms": "GPL-3.0-or-later",
+  "library_changes": [
+    {
+      "file": "ports/freertos/qf_port.c",
+      "reason": "Keep FromISR memory-pool duplicate storage compatible with v8.1.6 QMPool_get/put. Original putFromISR updated pfb[0] only, leaving stale pfb[1]; a subsequent task allocation fails core invariant342.",
+      "upstream_sha256": "b37fe64c53494cbcdb981052896629dd7ccabb1e2602d5a5be41869fd5586477",
+      "patched_sha256": "ede75264b76644b3b04e5693fff4856d1dd58e7b3592c6c53572e5868897148c",
+      "optional_diagnostics": "LAB5_TRACE_QUEUE records Bench event pointers and guards a NULL/uncopied get; excluded from nominal target."
+    }
+  ]
+}

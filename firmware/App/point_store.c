@@ -61,23 +61,35 @@ bool point_store_enqueue(PointStore *s, ReferencePoint p) {
     }
     s->queue[(s->head+s->count)%STORE_QUEUE]=p; ++s->count; return true;
 }
-void point_store_step(PointStore *s) {
-    if (!s->count || s->failed) return;
+bool point_store_next(const PointStore *s,PointStoreWork *work) {
+    if (!s->count || s->failed) return false;
+    *work=(PointStoreWork){.erase=s->erase_needed,.offset=s->slot*32+s->part*8};
+    if(!s->erase_needed){uint8_t frame[32];encode(frame,&s->queue[s->head]);memcpy(work->bytes,frame+s->part*8,8);}
+    return true;
+}
+void point_store_complete(PointStore *s,bool success) {
+    if(!s->count||s->failed)return;
+    if(!success){s->failed=true;return;}
     if (s->erase_needed) {
-        if (!s->flash.erase(s->flash.context,s->slot/PAGE_SLOTS)) s->failed=true;
-        else s->erase_needed=false;
+        s->erase_needed=false;
         return;
     }
-    uint8_t frame[32], verify[8];
-    encode(frame,&s->queue[s->head]);
-    unsigned offset=s->slot*32+s->part*8;
-    if (!s->flash.program(s->flash.context,offset,frame+s->part*8)) { s->failed=true; return; }
-    s->flash.read(s->flash.context,offset,verify,8);
-    if (memcmp(verify,frame+s->part*8,8)) { s->failed=true; return; }
     if (++s->part==4) {
         s->last_sequence=s->queue[s->head].sequence;
         ++s->committed; s->head=(s->head+1)%STORE_QUEUE; --s->count; s->part=0;
         s->slot=(s->slot+1)%SLOTS;
         s->erase_needed=s->slot%PAGE_SLOTS==0;
     }
+}
+void point_store_step(PointStore *s) {
+    PointStoreWork work;
+    if(!point_store_next(s,&work))return;
+    bool ok;
+    if(work.erase)ok=s->flash.erase(s->flash.context,s->slot/PAGE_SLOTS);
+    else {
+        uint8_t verify[8];
+        ok=s->flash.program(s->flash.context,work.offset,work.bytes);
+        if(ok){s->flash.read(s->flash.context,work.offset,verify,8);ok=memcmp(verify,work.bytes,8)==0;}
+    }
+    point_store_complete(s,ok);
 }

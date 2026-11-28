@@ -178,6 +178,20 @@ C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC
 LDSCRIPT = STM32C031C6Tx_RTOS.ld
 endif
 
+ifeq ($(LAB5),1)
+# Retain the Lab4 Cortex-M0+ kernel, tick and linker reservation. The old task
+# loops and synchronous drivers are not linked into the event-driven target.
+C_SOURCES := $(filter-out Platform/runtime.c Platform/rtos.c Platform/board.c Platform/serial_tx.c Platform/imu_transport.c Platform/internal_flash.c,$(C_SOURCES))
+C_SOURCES += Platform/qpc_bsp.c App/ao_bench.c App/ao_light.c App/ao_pose.c App/ao_start.c
+C_SOURCES += Devices/imu_async.c
+C_SOURCES += Middlewares/QP-C/src/qf/qep_hsm.c Middlewares/QP-C/src/qf/qf_act.c Middlewares/QP-C/src/qf/qf_qact.c Middlewares/QP-C/src/qf/qf_time.c Middlewares/QP-C/src/qf/qf_dyn.c Middlewares/QP-C/src/qf/qf_mem.c Middlewares/QP-C/src/qf/qf_ps.c Middlewares/QP-C/src/qf/qf_qeq.c Middlewares/QP-C/ports/freertos/qf_port.c
+C_INCLUDES += -IMiddlewares/QP-C/include -IMiddlewares/QP-C/ports/freertos
+C_DEFS += -DLAB5
+ifeq ($(QUEUE_TRACE),1)
+C_DEFS += -DLAB5_TRACE_QUEUE
+endif
+endif
+
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
@@ -193,10 +207,11 @@ all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET
 .PHONY: identity-force
 identity-force:
 $(BUILD_DIR)/build_identity.h: identity-force | $(BUILD_DIR)
-	LAB3_DIAGNOSTIC=$(LAB3_DIAGNOSTIC) LAB4=$(LAB4) DIAGNOSTIC=$(DIAGNOSTIC) TICK_HZ=$(TICK_HZ) RTOS_HEAP=$(RTOS_HEAP) STACK_CHECK=$(STACK_CHECK) OPT=$(OPT) python3 ../tools/build_identity.py > $(BUILD_DIR)/build_identity.tmp
+	LAB3_DIAGNOSTIC=$(LAB3_DIAGNOSTIC) LAB4=$(LAB4) LAB5=$(LAB5) QUEUE_TRACE=$(QUEUE_TRACE) DIAGNOSTIC=$(DIAGNOSTIC) TICK_HZ=$(TICK_HZ) RTOS_HEAP=$(RTOS_HEAP) STACK_CHECK=$(STACK_CHECK) OPT=$(OPT) python3 ../tools/build_identity.py > $(BUILD_DIR)/build_identity.tmp
 	cmp -s $@ $(BUILD_DIR)/build_identity.tmp || mv $(BUILD_DIR)/build_identity.tmp $@
 	@rm -f $(BUILD_DIR)/build_identity.tmp
 $(BUILD_DIR)/runtime.o: $(BUILD_DIR)/build_identity.h
+$(BUILD_DIR)/ao_bench.o: $(BUILD_DIR)/build_identity.h
 ifeq ($(LAB4),1)
 $(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
 $(BUILD_DIR)/port.o: CFLAGS += -fno-lto

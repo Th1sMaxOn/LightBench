@@ -56,9 +56,13 @@ UART_HandleTypeDef huart2;
 
 /* Private function prototypes -----------------------------------------------*/
 void SystemClock_Config(void);
+#ifndef LAB5
 static void MX_GPIO_Init(void);
+#endif
 static void MX_I2C1_Init(void);
+#ifndef LAB5
 static void MX_USART2_UART_Init(void);
+#endif
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -102,11 +106,18 @@ int main(void)
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
+#ifndef LAB5
   MX_GPIO_Init();
+#endif
   MX_I2C1_Init();
+#ifndef LAB5
   MX_USART2_UART_Init();
+#endif
   /* USER CODE BEGIN 2 */
-#ifdef LAB4_DIAGNOSTIC
+#ifdef LAB5
+  extern void qpc_app_start(void);
+  qpc_app_start();
+#elif defined(LAB4_DIAGNOSTIC)
   board_init();
   extern void rtos_diagnostic_start(void);
   rtos_diagnostic_start();
@@ -126,7 +137,9 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+#ifndef LAB5
     runtime_poll();
+#endif
   }
   /* USER CODE END 3 */
 }
@@ -220,6 +233,7 @@ static void MX_I2C1_Init(void)
   * @param None
   * @retval None
   */
+#ifndef LAB5
 static void MX_USART2_UART_Init(void)
 {
 
@@ -251,11 +265,14 @@ static void MX_USART2_UART_Init(void)
 
 }
 
+#endif
+
 /**
   * @brief GPIO Initialization Function
   * @param None
   * @retval None
   */
+#ifndef LAB5
 static void MX_GPIO_Init(void)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
@@ -291,6 +308,8 @@ static void MX_GPIO_Init(void)
 /* USER CODE BEGIN MX_GPIO_Init_2 */
 /* USER CODE END MX_GPIO_Init_2 */
 }
+
+#endif
 
 /* USER CODE BEGIN 4 */
 

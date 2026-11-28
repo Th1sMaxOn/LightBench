@@ -1,0 +1,156 @@
+{
+  "commit": "1a078e8ff21e36ab7c3a2b98a09e43712f18ec9e",
+  "files": {
+    "README.md": {
+      "upstream_sha256": "bc53ec5bddcd68f11f01b96c4b4620dd3d91d197df5255bab1a6c5558ba31e63",
+      "current_sha256": "bc53ec5bddcd68f11f01b96c4b4620dd3d91d197df5255bab1a6c5558ba31e63"
+    },
+    "LICENSE.txt": {
+      "upstream_sha256": "32559bd510a5200ad43d359dfd23048a4229901bbbb0e8bbdb7fc49d703887a8",
+      "current_sha256": "32559bd510a5200ad43d359dfd23048a4229901bbbb0e8bbdb7fc49d703887a8"
+    },
+    "LICENSES/GPL-3.0-or-later.txt": {
+      "upstream_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "current_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "LICENSES/LicenseRef-QL-dual.qlc": {
+      "upstream_sha256": "33593d065f3a7e2e7bb0535539f9ffdac6631d598429b8443311f9d423f9bf20",
+      "current_sha256": "33593d065f3a7e2e7bb0535539f9ffdac6631d598429b8443311f9d423f9bf20"
+    },
+    "LICENSES/LicenseRef-QL-commercial.txt": {
+      "upstream_sha256": "f014e63b7a9bb542d8901d46ce6482b0c79659d9a8b32543303b439c60a7828e",
+      "current_sha256": "f014e63b7a9bb542d8901d46ce6482b0c79659d9a8b32543303b439c60a7828e"
+    },
+    "LICENSES/QP-RasPi_GPL_Exception.txt": {
+      "upstream_sha256": "3d1a67b0bbe5a692586520ae11c08ccb0a87530ec03bf0ca86d16e624dd032c2",
+      "current_sha256": "3d1a67b0bbe5a692586520ae11c08ccb0a87530ec03bf0ca86d16e624dd032c2"
+    },
+    "include/qs_dummy.h": {
+      "upstream_sha256": "3453dc416d5da1f7d804339b11d8099c37ba60c317f4e1a8daa103d026dec918",
+      "current_sha256": "3453dc416d5da1f7d804339b11d8099c37ba60c317f4e1a8daa103d026dec918"
+    },
+    "include/qstamp.h": {
+      "upstream_sha256": "e6bf67ea2bb2359d56bbc52e73cc8a75c64ca4267f4eda10468d4c9794b35f8d",
+      "current_sha256": "e6bf67ea2bb2359d56bbc52e73cc8a75c64ca4267f4eda10468d4c9794b35f8d"
+    },
+    "include/qv.h": {
+      "upstream_sha256": "b5db1b4190f8ff5a37bab813dac6636efb6bcd55f7eec686ef7faf4765473dc8",
+      "current_sha256": "b5db1b4190f8ff5a37bab813dac6636efb6bcd55f7eec686ef7faf4765473dc8"
+    },
+    "include/qequeue.h": {
+      "upstream_sha256": "853f0fde9e6d139230a6515ddda93086a072aea3e1b771a8c5067d33275b47b8",
+      "current_sha256": "853f0fde9e6d139230a6515ddda93086a072aea3e1b771a8c5067d33275b47b8"
+    },
+    "include/README.md": {
+      "upstream_sha256": "567ae0b21c667871f6ff21f68e37676feed9e41eeefb471613f19d017fa1d994",
+      "current_sha256": "567ae0b21c667871f6ff21f68e37676feed9e41eeefb471613f19d017fa1d994"
+    },
+    "include/qp_cfgchk.h": {
+      "upstream_sha256": "38b4d8857d0e0b41aa30dcd0b52710d45a2a2e5ebb51945c50f984b2ec3ad6c3",
+      "current_sha256": "38b4d8857d0e0b41aa30dcd0b52710d45a2a2e5ebb51945c50f984b2ec3ad6c3"
+    },
+    "include/qpc.h": {
+      "upstream_sha256": "7deec01996cff5d746239bcd882ec4548a600be414b2d47650978f3bc9ba81fb",
+      "current_sha256": "7deec01996cff5d746239bcd882ec4548a600be414b2d47650978f3bc9ba81fb"
+    },
+    "include/qk.h": {
+      "upstream_sha256": "21be320010270e39c0942634d2fb969d444803b99fd2eb05fac63f59ef5ca6b9",
+      "current_sha256": "21be320010270e39c0942634d2fb969d444803b99fd2eb05fac63f59ef5ca6b9"
+    },
+    "include/qmpool.h": {
+      "upstream_sha256": "c8060bf0635615129047cafe05d66537d1800506eb2a549c975d9753a75d3fca",
+      "current_sha256": "c8060bf0635615129047cafe05d66537d1800506eb2a549c975d9753a75d3fca"
+    },
+    "include/qp.h": {
+      "upstream_sha256": "e29d2e66962ddc5029a2cf2cdc6b19ae19a0dfc0760a1ba2ff263e571a769ce4",
+      "current_sha256": "e29d2e66962ddc5029a2cf2cdc6b19ae19a0dfc0760a1ba2ff263e571a769ce4"
+    },
+    "include/qsafe.h": {
+      "upstream_sha256": "be008c3cbcd0297c04a2196e811ff9b8af5b4a9e4686480ccf9cae7dc5da4591",
+      "current_sha256": "be008c3cbcd0297c04a2196e811ff9b8af5b4a9e4686480ccf9cae7dc5da4591"
+    },
+    "include/qp_pkg.h": {
+      "upstream_sha256": "86690e166a60f532ef4f151a39c92f8597e39aa6c5937212b723113f68ac4ae7",
+      "current_sha256": "86690e166a60f532ef4f151a39c92f8597e39aa6c5937212b723113f68ac4ae7"
+    },
+    "ports/freertos/qf_port.c": {
+      "upstream_sha256": "b37fe64c53494cbcdb981052896629dd7ccabb1e2602d5a5be41869fd5586477",
+      "current_sha256": "ede75264b76644b3b04e5693fff4856d1dd58e7b3592c6c53572e5868897148c"
+    },
+    "ports/freertos/syscalls.c": {
+      "upstream_sha256": "497260c695beeca7f162e7452c5fa5f14d36b2155aeb3eba45e12df172a65798",
+      "current_sha256": "497260c695beeca7f162e7452c5fa5f14d36b2155aeb3eba45e12df172a65798"
+    },
+    "ports/freertos/qs_port.h": {
+      "upstream_sha256": "c6ecf525ad5f7e0b9c906f08b9f64e4d08d13415caff6b6cf55b20311bbe9b21",
+      "current_sha256": "c6ecf525ad5f7e0b9c906f08b9f64e4d08d13415caff6b6cf55b20311bbe9b21"
+    },
+    "ports/freertos/qp_port.h": {
+      "upstream_sha256": "500826423e5558cd9930679072535d78d4fbb35ac8b837b55945a13697153f64",
+      "current_sha256": "500826423e5558cd9930679072535d78d4fbb35ac8b837b55945a13697153f64"
+    },
+    "src/qs/qstamp.c": {
+      "upstream_sha256": "5fe02d5c547910d94ba80991bf432d383f281ac18cdb941de95ecdd2c99bce86",
+      "current_sha256": "5fe02d5c547910d94ba80991bf432d383f281ac18cdb941de95ecdd2c99bce86"
+    },
+    "src/qf/qf_actq.c": {
+      "upstream_sha256": "22852d900aadcbbd4adeced778bbfc873b2919eebdb46726fedb76f8424902b4",
+      "current_sha256": "22852d900aadcbbd4adeced778bbfc873b2919eebdb46726fedb76f8424902b4"
+    },
+    "src/qf/qf_qact.c": {
+      "upstream_sha256": "549b71bec89747dfd70e37a7992f73327d1cfd5330aabb3766b6e0eb798e2fdd",
+      "current_sha256": "549b71bec89747dfd70e37a7992f73327d1cfd5330aabb3766b6e0eb798e2fdd"
+    },
+    "src/qf/qf_time.c": {
+      "upstream_sha256": "b787e75466bffbaded6d7671d79f07affcf845afc9af432a48db2b5e1c9761aa",
+      "current_sha256": "b787e75466bffbaded6d7671d79f07affcf845afc9af432a48db2b5e1c9761aa"
+    },
+    "src/qf/qf_mem.c": {
+      "upstream_sha256": "c47503faa44ad5169fbb3e9aa29cb8f178b7d9ab4eeb73eb3f286a30a5e95de4",
+      "current_sha256": "c47503faa44ad5169fbb3e9aa29cb8f178b7d9ab4eeb73eb3f286a30a5e95de4"
+    },
+    "src/qf/qf_ps.c": {
+      "upstream_sha256": "849afc1c6149fafe297a46eef11c72cd4471490a9d06e3331afcfecfc62e9c50",
+      "current_sha256": "849afc1c6149fafe297a46eef11c72cd4471490a9d06e3331afcfecfc62e9c50"
+    },
+    "src/qf/qf_act.c": {
+      "upstream_sha256": "015f97600bc0a0bbf6f3b5b4432a222415b2d75420a845517f6c8a539aa0a7a2",
+      "current_sha256": "015f97600bc0a0bbf6f3b5b4432a222415b2d75420a845517f6c8a539aa0a7a2"
+    },
+    "src/qf/qep_hsm.c": {
+      "upstream_sha256": "b70957636bceddbda5a18e559f1c8b261fe59162c347371210cc49c69beb79f5",
+      "current_sha256": "b70957636bceddbda5a18e559f1c8b261fe59162c347371210cc49c69beb79f5"
+    },
+    "src/qf/qf_qeq.c": {
+      "upstream_sha256": "5c41202d45539005e75d493c4013102b671f0e3040a0c933397321bef7c462da",
+      "current_sha256": "5c41202d45539005e75d493c4013102b671f0e3040a0c933397321bef7c462da"
+    },
+    "src/qf/qf_qmact.c": {
+      "upstream_sha256": "29515bd9a25f08c60f69cd18b58aa1dcc46d7d998662d7bfbb0574515f1bf2b3",
+      "current_sha256": "29515bd9a25f08c60f69cd18b58aa1dcc46d7d998662d7bfbb0574515f1bf2b3"
+    },
+    "src/qf/qep_msm.c": {
+      "upstream_sha256": "8cf0adaa4b315a5458a16daea44155e07f17744aa951fd598f4db2ca0721938f",
+      "current_sha256": "8cf0adaa4b315a5458a16daea44155e07f17744aa951fd598f4db2ca0721938f"
+    },
+    "src/qf/qf_defer.c": {
+      "upstream_sha256": "d4b429f71903a2006ac8ef8148f06e353107cd36e1c554dc85abe67477acc49d",
+      "current_sha256": "d4b429f71903a2006ac8ef8148f06e353107cd36e1c554dc85abe67477acc49d"
+    },
+    "src/qf/qf_dyn.c": {
+      "upstream_sha256": "4d9cfc2a8af10690bd89430049926e61e7f51e52888132b6ee80f5eb9d210acd",
+      "current_sha256": "4d9cfc2a8af10690bd89430049926e61e7f51e52888132b6ee80f5eb9d210acd"
+    },
+    "src/qk/qk.c": {
+      "upstream_sha256": "5914bfcb3e06e95e088a878214602d5cc12e8e392ad79795d8ec7dd2858b2104",
+      "current_sha256": "5914bfcb3e06e95e088a878214602d5cc12e8e392ad79795d8ec7dd2858b2104"
+    },
+    "src/qv/qv.c": {
+      "upstream_sha256": "3f8edbf8be19b52222202b326dc98a57830604227825c2e3e78b99da65d8749f",
+      "current_sha256": "3f8edbf8be19b52222202b326dc98a57830604227825c2e3e78b99da65d8749f"
+    }
+  },
+  "local_patches": [
+    "ports/freertos/qf_port.c"
+  ]
+}

@@ -44,7 +44,11 @@ void rtos_trace(void *);
 #define configUSE_RECURSIVE_MUTEXES 0
 #define configUSE_TIMERS 0
 #define configUSE_IDLE_HOOK 0
+#ifdef LAB5
+#define configUSE_TICK_HOOK 1
+#else
 #define configUSE_TICK_HOOK 0
+#endif
 #ifndef LAB4_STACK_CHECK
 #define LAB4_STACK_CHECK 2
 #endif
@@ -67,4 +71,9 @@ uint64_t rtos_time64(void);
 #define vPortSVCHandler SVC_Handler
 #define xPortPendSVHandler PendSV_Handler
 #define traceTASK_SWITCHED_IN() rtos_trace((void *)pxCurrentTCB)
+#ifdef LAB5
+void qpc_queue_observe(void *,unsigned);
+#define traceQUEUE_SEND(q) qpc_queue_observe((q),(unsigned)((q)->uxMessagesWaiting+1u))
+#define traceQUEUE_SEND_FROM_ISR(q) qpc_queue_observe((q),(unsigned)((q)->uxMessagesWaiting+1u))
+#endif
 #endif

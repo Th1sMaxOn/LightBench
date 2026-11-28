@@ -1,4 +1,9 @@
 IMAGE ?= lightbench-build:lab2
+.DEFAULT_GOAL := image
+
+.PHONY: build-lab5
+build-lab5: image
+	docker run --rm -e LIGHTBENCH_BASE=$(shell git rev-parse --short=7 HEAD) -v "$(CURDIR):/workspace" -w /workspace $(IMAGE) make -C firmware LAB4=1 LAB5=1 BUILD_DIR=build-lab5-product all
 
 .PHONY: image build clean
 

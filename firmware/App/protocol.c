@@ -12,7 +12,8 @@ BenchCommand protocol_feed(CommandReader *reader, int ch) {
         else if (reader->length) {
             reader->line[reader->length] = 0;
             const char *names[] = {"run", "stop", "status", "export", "selftest", "imuaddr 0x68", "imuaddr 0x69",
-                "metrics", "metrics reset", "period 20", "period 10", "period 5", "period 2", "period 1"};
+                "metrics", "metrics reset", "period 20", "period 10", "period 5", "period 2", "period 1",
+                "TASKS","STACK","QSTAT"};
             result = CMD_UNKNOWN;
             for (unsigned i = 0; i < sizeof(names) / sizeof(names[0]); ++i)
                 if (!strcmp(reader->line, names[i])) { result = (BenchCommand)(CMD_RUN + i); break; }

@@ -1,6 +1,14 @@
 [wokwi]
-version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-vcdFile = 'wokwi.vcd'
-rfc2217ServerPort = 4503
+version=1
+firmware='docs/firmware/lab3/firmware.hex'
+elf='docs/firmware/lab3/firmware.elf'
+rfc2217ServerPort=4564
+vcdFile='demo-output.vcd'
+
+[[chip]]
+name='events'
+binary='events.chip.wasm'
+
+[[chip]]
+name='lightprobe'
+binary='lightprobe.chip.wasm'

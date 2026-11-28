@@ -31,15 +31,6 @@
       }
     },
     {
-      "type": "wokwi-photoresistor-sensor",
-      "id": "ldr",
-      "top": 60,
-      "left": 290,
-      "attrs": {
-        "lux": "10"
-      }
-    },
-    {
       "type": "wokwi-resistor",
       "id": "r1",
       "top": -160,
@@ -63,10 +54,24 @@
       "top": -100,
       "left": 520,
       "attrs": {
-        "channelNames": "SCL,SDA,UART_TX,BUTTON,ADC_MARK,LED,POINT,IMU_MARK",
-        "bufferSize": "4000000",
+        "channelNames": "SCL,SDA,UART_TX,BUTTON,ADC_MARK,UART_RX,POINT,IMU_MARK",
+        "bufferSize": "8000000",
         "triggerMode": "off"
       }
+    },
+    {
+      "type": "chip-events",
+      "id": "events",
+      "top": 300,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "chip-lightprobe",
+      "id": "lightprobe",
+      "top": 120,
+      "left": 290,
+      "attrs": {}
     }
   ],
   "connections": [
@@ -91,18 +96,6 @@
     [
       "nucleo:GND.1",
       "imu:GND",
-      "black",
-      []
-    ],
-    [
-      "nucleo:3V3.1",
-      "ldr:VCC",
-      "red",
-      []
-    ],
-    [
-      "nucleo:GND.1",
-      "ldr:GND",
       "black",
       []
     ],
@@ -149,12 +142,6 @@
       []
     ],
     [
-      "ldr:AO",
-      "nucleo:PA0",
-      "purple",
-      []
-    ],
-    [
       "nucleo:PB8",
       "logic:D0",
       "green",
@@ -181,12 +168,6 @@
     [
       "nucleo:PA4",
       "logic:D4",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA5",
-      "logic:D5",
       "green",
       []
     ],
@@ -218,6 +199,24 @@
       "nucleo:PB1",
       "logic:D7",
       "green",
+      []
+    ],
+    [
+      "events:OUT",
+      "nucleo:PA1",
+      "",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D5",
+      "",
+      []
+    ],
+    [
+      "lightprobe:OUT",
+      "nucleo:PA0",
+      "purple",
       []
     ]
   ],

@@ -194,6 +194,7 @@ void qpc_uart_isr(void) {
         BenchEvent *e;uint8_t ch=(flags&USART_ISR_RXNE_RXFNE)?(uint8_t)USART2->RDR:0;
         Q_NEW_X_FROM_ISR(e,BenchEvent,4,RX_SIG);
         if(e){e->value=ch;e->result=errors?1:0;e->at=qpc_ms();
+            e->release=qpc_rx_lost; /* RX uses this field for the drop count at byte arrival. */
             if(!QACTIVE_POST_X_FROM_ISR(AO_Bench,&e->super,2,&wake,0))++qpc_rx_lost;
         }else ++qpc_rx_lost;
     }

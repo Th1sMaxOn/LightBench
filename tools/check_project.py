@@ -10,7 +10,7 @@ FIRMWARE = ROOT / 'firmware'
 DOMAIN = FIRMWARE / 'App'
 DRIVERS = FIRMWARE / 'Devices'
 STANDARD = {'stdbool.h', 'stdint.h', 'stddef.h', 'stdio.h', 'string.h',
-            'limits.h', 'math.h', 'stdlib.h'}
+            'limits.h', 'math.h', 'stdlib.h', 'stdarg.h'}
 
 
 def verify_dependencies():
@@ -26,6 +26,13 @@ def verify_dependencies():
         'point_store': {'point_store.h', 'records.h'},
         'records': {'records.h'}, 'protocol': {'protocol.h'},
         'pose': {'pose.h'}, 'mpu6050': {'mpu6050.h'},
+        'imu_async': {'imu_async.h','mpu6050.h'},
+        'ao': {'qpc.h'},
+        'ao_start': {'ao.h','qpc_bsp.h','measurement.h'},
+        'ao_bench': {'ao.h','bench.h','protocol.h','point_store.h','qpc_bsp.h',
+                     'measurement.h','text_format.h','build_identity.h'},
+        'ao_light': {'ao.h','qpc_bsp.h'},
+        'ao_pose': {'ao.h','qpc_bsp.h','imu_async.h'},
     }
     for folder in (DOMAIN, DRIVERS):
         for source in folder.glob('*.[ch]'):
@@ -66,6 +73,20 @@ def verify_vendor_manifest():
         path = FIRMWARE / relative
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError(f'vendor file changed: {path}')
+    qp = FIRMWARE / 'Middlewares/QP-C'
+    version = json.loads((qp / 'VERSION.json').read_text())
+    inventory = json.loads((qp / 'VENDOR.json').read_text())
+    if inventory['commit'] != version['commit']:
+        raise ValueError('QP/C revision does not match vendor inventory')
+    changed = []
+    for relative, hashes in inventory['files'].items():
+        path = qp / relative
+        if hashlib.sha256(path.read_bytes()).hexdigest() != hashes['current_sha256']:
+            raise ValueError(f'QP/C vendor file changed: {path}')
+        if hashes['current_sha256'] != hashes['upstream_sha256']:
+            changed.append(relative)
+    if changed != inventory['local_patches']:
+        raise ValueError('QP/C patch inventory mismatch')
 
 
 def main():

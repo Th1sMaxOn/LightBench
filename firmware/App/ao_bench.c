@@ -18,7 +18,7 @@ typedef struct {
     PointStoreWork flash_job;CommandReader reader;
     Timing timing[M_COUNT];
     char tx[1024];unsigned head,tail;
-    uint32_t last_status,epoch,busy,rx_lost,tx_lost,seen_rx_lost;
+    uint32_t last_status,epoch,busy,rx_errors,tx_lost,seen_rx_lost;
     uint32_t previous_adc,previous_imu,missed_adc,missed_imu;
     uint32_t export_crc,flash_started;
     uint32_t irq_n,irq_max;
@@ -49,7 +49,7 @@ static void status(BenchAO *me,uint32_t now){
     (void)line(me,"status ms=%lu series=%lu running=%u adc=%u raw=%u light_ms=%lu imu=%u angle_cdeg=%s pose_ms=%lu flags=%u points=%u overwritten=%lu rx_lost=%lu tx_lost=%lu store=flash pending=%u committed=%lu rejected=%lu lost=%lu failed=%u\r\n",
         (unsigned long)now,(unsigned long)b->series,b->running,b->light.valid,b->light.raw,(unsigned long)b->light.time_ms,
         b->pose.valid,angle_text(b->pose.angle_cdeg,angle),(unsigned long)b->pose.time_ms,p.flags,b->history.count,
-        (unsigned long)b->history.overwritten,(unsigned long)me->rx_lost,(unsigned long)me->tx_lost,
+        (unsigned long)b->history.overwritten,(unsigned long)(me->rx_errors+qpc_rx_lost),(unsigned long)me->tx_lost,
         s->count,(unsigned long)s->last_sequence,(unsigned long)s->rejected,(unsigned long)s->lost,s->failed);
 }
 static void summary(BenchAO *me,char const *reason){
@@ -138,7 +138,7 @@ static void report_step(BenchAO *me){
     }else if(me->report_at==M_COUNT){
         (void)line(me,"MEASURE us=%lu elapsed_us=%lu busy_us=%lu missed_adc=%lu missed_imu=%lu stack=%lu heap=0 period_ms=%u rx_lost=%lu tx_lost=%lu hal_ms=%lu resolution_us=1000\r\n",
             (unsigned long)measurement_us(),(unsigned long)(measurement_us()-me->epoch),(unsigned long)me->busy,(unsigned long)me->missed_adc,
-            (unsigned long)me->missed_imu,(unsigned long)measurement_stack(),me->period,(unsigned long)me->rx_lost,(unsigned long)me->tx_lost,(unsigned long)qpc_ms());
+            (unsigned long)me->missed_imu,(unsigned long)measurement_stack(),me->period,(unsigned long)(me->rx_errors+qpc_rx_lost),(unsigned long)me->tx_lost,(unsigned long)qpc_ms());
     }else{tasks(me);qstat(me);}
     ++me->report_at;
 }
@@ -162,8 +162,9 @@ static QState active(BenchAO *me,QEvt const *e){
     case RX_SIG:{
         BenchEvent const *a=(BenchEvent const *)e;
         uint32_t latency=(now-a->at)*1000u;++me->irq_n;if(latency>me->irq_max)me->irq_max=latency;
-        if(a->result){++me->rx_lost;protocol_overflow(&me->reader);}
-        if(qpc_rx_lost!=me->seen_rx_lost){me->rx_lost+=qpc_rx_lost-me->seen_rx_lost;me->seen_rx_lost=qpc_rx_lost;protocol_overflow(&me->reader);}
+        if(a->result){++me->rx_errors;protocol_overflow(&me->reader);}
+        uint32_t dropped=a->release; /* Apply losses in receive order, even with queued delimiters. */
+        if(dropped!=me->seen_rx_lost){me->seen_rx_lost=dropped;protocol_overflow(&me->reader);}
         BenchCommand c=protocol_feed(&me->reader,a->value);if(c!=CMD_NONE)execute(me,c,now);measured(me,M_RX,start);break;
     }
     case LIGHT_SIG:case POSE_SIG:{

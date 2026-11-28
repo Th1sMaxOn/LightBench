@@ -1,0 +1,841 @@
+{
+  "status": "verified",
+  "scope": "Active-series button latency and one point per pulse; stopped-series rejection is separate",
+  "stand": "Nucleo-C031C6 / Wokwi 4.1.0",
+  "last_vcd_transition_s": 150.361717525,
+  "button_presses": 80,
+  "point_toggles": 80,
+  "unpaired_toggles": 0,
+  "outside_29_to_80_ms": 0,
+  "latency_ms": {
+    "n": 80,
+    "min": 29.634775,
+    "mean": 30.618410625,
+    "max": 35.977525
+  },
+  "pairs": [
+    {
+      "button_ns": 72000000000,
+      "release_ns": 72070000000,
+      "point_ns": [
+        72030696775
+      ],
+      "latency_ms": [
+        30.696775
+      ]
+    },
+    {
+      "button_ns": 72500000000,
+      "release_ns": 72570000000,
+      "point_ns": [
+        72529676525
+      ],
+      "latency_ms": [
+        29.676525
+      ]
+    },
+    {
+      "button_ns": 73000000000,
+      "release_ns": 73070000000,
+      "point_ns": [
+        73035977525
+      ],
+      "latency_ms": [
+        35.977525
+      ]
+    },
+    {
+      "button_ns": 73500000000,
+      "release_ns": 73570000000,
+      "point_ns": [
+        73529655525
+      ],
+      "latency_ms": [
+        29.655525
+      ]
+    },
+    {
+      "button_ns": 74000000000,
+      "release_ns": 74070000000,
+      "point_ns": [
+        74029645275
+      ],
+      "latency_ms": [
+        29.645275
+      ]
+    },
+    {
+      "button_ns": 74500000000,
+      "release_ns": 74570000000,
+      "point_ns": [
+        74529634775
+      ],
+      "latency_ms": [
+        29.634775
+      ]
+    },
+    {
+      "button_ns": 75000000000,
+      "release_ns": 75070000000,
+      "point_ns": [
+        75030355525
+      ],
+      "latency_ms": [
+        30.355525
+      ]
+    },
+    {
+      "button_ns": 75500000000,
+      "release_ns": 75570000000,
+      "point_ns": [
+        75530343900
+      ],
+      "latency_ms": [
+        30.3439
+      ]
+    },
+    {
+      "button_ns": 76000000000,
+      "release_ns": 76070000000,
+      "point_ns": [
+        76030597600
+      ],
+      "latency_ms": [
+        30.5976
+      ]
+    },
+    {
+      "button_ns": 76500000000,
+      "release_ns": 76570000000,
+      "point_ns": [
+        76530322325
+      ],
+      "latency_ms": [
+        30.322325
+      ]
+    },
+    {
+      "button_ns": 77000000000,
+      "release_ns": 77070000000,
+      "point_ns": [
+        77030576775
+      ],
+      "latency_ms": [
+        30.576775
+      ]
+    },
+    {
+      "button_ns": 77500000000,
+      "release_ns": 77570000000,
+      "point_ns": [
+        77530302050
+      ],
+      "latency_ms": [
+        30.30205
+      ]
+    },
+    {
+      "button_ns": 78000000000,
+      "release_ns": 78070000000,
+      "point_ns": [
+        78030554125
+      ],
+      "latency_ms": [
+        30.554125
+      ]
+    },
+    {
+      "button_ns": 78500000000,
+      "release_ns": 78570000000,
+      "point_ns": [
+        78530280675
+      ],
+      "latency_ms": [
+        30.280675
+      ]
+    },
+    {
+      "button_ns": 79000000000,
+      "release_ns": 79070000000,
+      "point_ns": [
+        79030533250
+      ],
+      "latency_ms": [
+        30.53325
+      ]
+    },
+    {
+      "button_ns": 79500000000,
+      "release_ns": 79570000000,
+      "point_ns": [
+        79530259800
+      ],
+      "latency_ms": [
+        30.2598
+      ]
+    },
+    {
+      "button_ns": 80000000000,
+      "release_ns": 80070000000,
+      "point_ns": [
+        80030512375
+      ],
+      "latency_ms": [
+        30.512375
+      ]
+    },
+    {
+      "button_ns": 80500000000,
+      "release_ns": 80570000000,
+      "point_ns": [
+        80530239100
+      ],
+      "latency_ms": [
+        30.2391
+      ]
+    },
+    {
+      "button_ns": 81000000000,
+      "release_ns": 81070000000,
+      "point_ns": [
+        81030491450
+      ],
+      "latency_ms": [
+        30.49145
+      ]
+    },
+    {
+      "button_ns": 81500000000,
+      "release_ns": 81570000000,
+      "point_ns": [
+        81530218275
+      ],
+      "latency_ms": [
+        30.218275
+      ]
+    },
+    {
+      "button_ns": 82000000000,
+      "release_ns": 82070000000,
+      "point_ns": [
+        82030470625
+      ],
+      "latency_ms": [
+        30.470625
+      ]
+    },
+    {
+      "button_ns": 82500000000,
+      "release_ns": 82570000000,
+      "point_ns": [
+        82530460200
+      ],
+      "latency_ms": [
+        30.4602
+      ]
+    },
+    {
+      "button_ns": 83000000000,
+      "release_ns": 83070000000,
+      "point_ns": [
+        83030449800
+      ],
+      "latency_ms": [
+        30.4498
+      ]
+    },
+    {
+      "button_ns": 83500000000,
+      "release_ns": 83570000000,
+      "point_ns": [
+        83530176375
+      ],
+      "latency_ms": [
+        30.176375
+      ]
+    },
+    {
+      "button_ns": 84000000000,
+      "release_ns": 84070000000,
+      "point_ns": [
+        84030428975
+      ],
+      "latency_ms": [
+        30.428975
+      ]
+    },
+    {
+      "button_ns": 84500000000,
+      "release_ns": 84570000000,
+      "point_ns": [
+        84530155550
+      ],
+      "latency_ms": [
+        30.15555
+      ]
+    },
+    {
+      "button_ns": 85000000000,
+      "release_ns": 85070000000,
+      "point_ns": [
+        85030408275
+      ],
+      "latency_ms": [
+        30.408275
+      ]
+    },
+    {
+      "button_ns": 85500000000,
+      "release_ns": 85570000000,
+      "point_ns": [
+        85530134900
+      ],
+      "latency_ms": [
+        30.1349
+      ]
+    },
+    {
+      "button_ns": 86000000000,
+      "release_ns": 86070000000,
+      "point_ns": [
+        86030387525
+      ],
+      "latency_ms": [
+        30.387525
+      ]
+    },
+    {
+      "button_ns": 86500000000,
+      "release_ns": 86570000000,
+      "point_ns": [
+        86530377025
+      ],
+      "latency_ms": [
+        30.377025
+      ]
+    },
+    {
+      "button_ns": 87000000000,
+      "release_ns": 87070000000,
+      "point_ns": [
+        87030366525
+      ],
+      "latency_ms": [
+        30.366525
+      ]
+    },
+    {
+      "button_ns": 87500000000,
+      "release_ns": 87570000000,
+      "point_ns": [
+        87530356275
+      ],
+      "latency_ms": [
+        30.356275
+      ]
+    },
+    {
+      "button_ns": 88000000000,
+      "release_ns": 88070000000,
+      "point_ns": [
+        88030346275
+      ],
+      "latency_ms": [
+        30.346275
+      ]
+    },
+    {
+      "button_ns": 88500000000,
+      "release_ns": 88570000000,
+      "point_ns": [
+        88530335275
+      ],
+      "latency_ms": [
+        30.335275
+      ]
+    },
+    {
+      "button_ns": 89000000000,
+      "release_ns": 89070000000,
+      "point_ns": [
+        89030325025
+      ],
+      "latency_ms": [
+        30.325025
+      ]
+    },
+    {
+      "button_ns": 89500000000,
+      "release_ns": 89570000000,
+      "point_ns": [
+        89530314525
+      ],
+      "latency_ms": [
+        30.314525
+      ]
+    },
+    {
+      "button_ns": 90000000000,
+      "release_ns": 90070000000,
+      "point_ns": [
+        90032041625
+      ],
+      "latency_ms": [
+        32.041625
+      ]
+    },
+    {
+      "button_ns": 90500000000,
+      "release_ns": 90570000000,
+      "point_ns": [
+        90530293700
+      ],
+      "latency_ms": [
+        30.2937
+      ]
+    },
+    {
+      "button_ns": 91000000000,
+      "release_ns": 91070000000,
+      "point_ns": [
+        91030284025
+      ],
+      "latency_ms": [
+        30.284025
+      ]
+    },
+    {
+      "button_ns": 91500000000,
+      "release_ns": 91570000000,
+      "point_ns": [
+        91530272850
+      ],
+      "latency_ms": [
+        30.27285
+      ]
+    },
+    {
+      "button_ns": 92000000000,
+      "release_ns": 92070000000,
+      "point_ns": [
+        92030262425
+      ],
+      "latency_ms": [
+        30.262425
+      ]
+    },
+    {
+      "button_ns": 92500000000,
+      "release_ns": 92570000000,
+      "point_ns": [
+        92530252000
+      ],
+      "latency_ms": [
+        30.252
+      ]
+    },
+    {
+      "button_ns": 93000000000,
+      "release_ns": 93070000000,
+      "point_ns": [
+        93030241575
+      ],
+      "latency_ms": [
+        30.241575
+      ]
+    },
+    {
+      "button_ns": 93500000000,
+      "release_ns": 93570000000,
+      "point_ns": [
+        93530231150
+      ],
+      "latency_ms": [
+        30.23115
+      ]
+    },
+    {
+      "button_ns": 94000000000,
+      "release_ns": 94070000000,
+      "point_ns": [
+        94030220725
+      ],
+      "latency_ms": [
+        30.220725
+      ]
+    },
+    {
+      "button_ns": 94500000000,
+      "release_ns": 94570000000,
+      "point_ns": [
+        94530210325
+      ],
+      "latency_ms": [
+        30.210325
+      ]
+    },
+    {
+      "button_ns": 95000000000,
+      "release_ns": 95070000000,
+      "point_ns": [
+        95030199825
+      ],
+      "latency_ms": [
+        30.199825
+      ]
+    },
+    {
+      "button_ns": 95500000000,
+      "release_ns": 95570000000,
+      "point_ns": [
+        95530189425
+      ],
+      "latency_ms": [
+        30.189425
+      ]
+    },
+    {
+      "button_ns": 96000000000,
+      "release_ns": 96070000000,
+      "point_ns": [
+        96030179050
+      ],
+      "latency_ms": [
+        30.17905
+      ]
+    },
+    {
+      "button_ns": 96500000000,
+      "release_ns": 96570000000,
+      "point_ns": [
+        96530168675
+      ],
+      "latency_ms": [
+        30.168675
+      ]
+    },
+    {
+      "button_ns": 97000000000,
+      "release_ns": 97070000000,
+      "point_ns": [
+        97030158275
+      ],
+      "latency_ms": [
+        30.158275
+      ]
+    },
+    {
+      "button_ns": 97500000000,
+      "release_ns": 97570000000,
+      "point_ns": [
+        97530147875
+      ],
+      "latency_ms": [
+        30.147875
+      ]
+    },
+    {
+      "button_ns": 98000000000,
+      "release_ns": 98070000000,
+      "point_ns": [
+        98030137500
+      ],
+      "latency_ms": [
+        30.1375
+      ]
+    },
+    {
+      "button_ns": 98500000000,
+      "release_ns": 98570000000,
+      "point_ns": [
+        98530126875
+      ],
+      "latency_ms": [
+        30.126875
+      ]
+    },
+    {
+      "button_ns": 99000000000,
+      "release_ns": 99070000000,
+      "point_ns": [
+        99030116475
+      ],
+      "latency_ms": [
+        30.116475
+      ]
+    },
+    {
+      "button_ns": 99500000000,
+      "release_ns": 99570000000,
+      "point_ns": [
+        99530106075
+      ],
+      "latency_ms": [
+        30.106075
+      ]
+    },
+    {
+      "button_ns": 100000000000,
+      "release_ns": 100070000000,
+      "point_ns": [
+        100030095700
+      ],
+      "latency_ms": [
+        30.0957
+      ]
+    },
+    {
+      "button_ns": 100500000000,
+      "release_ns": 100570000000,
+      "point_ns": [
+        100530087075
+      ],
+      "latency_ms": [
+        30.087075
+      ]
+    },
+    {
+      "button_ns": 101000000000,
+      "release_ns": 101070000000,
+      "point_ns": [
+        101030076925
+      ],
+      "latency_ms": [
+        30.076925
+      ]
+    },
+    {
+      "button_ns": 101500000000,
+      "release_ns": 101570000000,
+      "point_ns": [
+        101530066325
+      ],
+      "latency_ms": [
+        30.066325
+      ]
+    },
+    {
+      "button_ns": 102000000000,
+      "release_ns": 102070000000,
+      "point_ns": [
+        102031793250
+      ],
+      "latency_ms": [
+        31.79325
+      ]
+    },
+    {
+      "button_ns": 102500000000,
+      "release_ns": 102570000000,
+      "point_ns": [
+        102531782925
+      ],
+      "latency_ms": [
+        31.782925
+      ]
+    },
+    {
+      "button_ns": 103000000000,
+      "release_ns": 103070000000,
+      "point_ns": [
+        103031772325
+      ],
+      "latency_ms": [
+        31.772325
+      ]
+    },
+    {
+      "button_ns": 103500000000,
+      "release_ns": 103570000000,
+      "point_ns": [
+        103531762275
+      ],
+      "latency_ms": [
+        31.762275
+      ]
+    },
+    {
+      "button_ns": 104000000000,
+      "release_ns": 104070000000,
+      "point_ns": [
+        104031753675
+      ],
+      "latency_ms": [
+        31.753675
+      ]
+    },
+    {
+      "button_ns": 104500000000,
+      "release_ns": 104570000000,
+      "point_ns": [
+        104531743075
+      ],
+      "latency_ms": [
+        31.743075
+      ]
+    },
+    {
+      "button_ns": 105000000000,
+      "release_ns": 105070000000,
+      "point_ns": [
+        105031733025
+      ],
+      "latency_ms": [
+        31.733025
+      ]
+    },
+    {
+      "button_ns": 105500000000,
+      "release_ns": 105570000000,
+      "point_ns": [
+        105531722325
+      ],
+      "latency_ms": [
+        31.722325
+      ]
+    },
+    {
+      "button_ns": 106000000000,
+      "release_ns": 106070000000,
+      "point_ns": [
+        106031708075
+      ],
+      "latency_ms": [
+        31.708075
+      ]
+    },
+    {
+      "button_ns": 106500000000,
+      "release_ns": 106570000000,
+      "point_ns": [
+        106531697825
+      ],
+      "latency_ms": [
+        31.697825
+      ]
+    },
+    {
+      "button_ns": 107000000000,
+      "release_ns": 107070000000,
+      "point_ns": [
+        107031687300
+      ],
+      "latency_ms": [
+        31.6873
+      ]
+    },
+    {
+      "button_ns": 107500000000,
+      "release_ns": 107570000000,
+      "point_ns": [
+        107531676825
+      ],
+      "latency_ms": [
+        31.676825
+      ]
+    },
+    {
+      "button_ns": 108000000000,
+      "release_ns": 108070000000,
+      "point_ns": [
+        108031666600
+      ],
+      "latency_ms": [
+        31.6666
+      ]
+    },
+    {
+      "button_ns": 108500000000,
+      "release_ns": 108570000000,
+      "point_ns": [
+        108531656075
+      ],
+      "latency_ms": [
+        31.656075
+      ]
+    },
+    {
+      "button_ns": 109000000000,
+      "release_ns": 109070000000,
+      "point_ns": [
+        109031646025
+      ],
+      "latency_ms": [
+        31.646025
+      ]
+    },
+    {
+      "button_ns": 109500000000,
+      "release_ns": 109570000000,
+      "point_ns": [
+        109531635525
+      ],
+      "latency_ms": [
+        31.635525
+      ]
+    },
+    {
+      "button_ns": 110000000000,
+      "release_ns": 110070000000,
+      "point_ns": [
+        110029891275
+      ],
+      "latency_ms": [
+        29.891275
+      ]
+    },
+    {
+      "button_ns": 110500000000,
+      "release_ns": 110570000000,
+      "point_ns": [
+        110529880875
+      ],
+      "latency_ms": [
+        29.880875
+      ]
+    },
+    {
+      "button_ns": 111000000000,
+      "release_ns": 111070000000,
+      "point_ns": [
+        111029870225
+      ],
+      "latency_ms": [
+        29.870225
+      ]
+    },
+    {
+      "button_ns": 111500000000,
+      "release_ns": 111570000000,
+      "point_ns": [
+        111529860100
+      ],
+      "latency_ms": [
+        29.8601
+      ]
+    }
+  ],
+  "last_complete_uart_status_ms": 125014,
+  "fatal_uart": [],
+  "adc_mark": {
+    "pulses": 7515,
+    "width_us_median": 271.0,
+    "period_us_min": 19653.0,
+    "period_us_median": 19999.525,
+    "period_us_max": 20325.25,
+    "intervals_over_40ms": 0
+  },
+  "imu_mark": {
+    "pulses": 6750,
+    "width_us_median": 4558.525,
+    "period_us_min": 19900.75,
+    "period_us_median": 19999.525,
+    "period_us_max": 1039982.0,
+    "intervals_over_40ms": 15
+  },
+  "sha256": {
+    "capture.vcd": "6b1b2e9c110eaf328319461afdedb0a75d5460f0a567e9deccf8dda16d74b75a",
+    "uart.raw": "71a3d3c63e3a7a9cc7bca23b332d596ed01b9df02809ba6caf956eebe64990a7",
+    "firmware.elf": "9c4c644b2ef84925b13ebc3eace16f5ac3707c3d927f9782f1b0d99b6d5592bf"
+  }
+}

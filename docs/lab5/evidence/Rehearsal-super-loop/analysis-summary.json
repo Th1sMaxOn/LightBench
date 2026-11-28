@@ -1,0 +1,45 @@
+{
+  "folder": "baseline-rehearsal-20261125",
+  "fatal": [],
+  "exports": {
+    "count": 1,
+    "last": {
+      "rows": 4,
+      "overwritten": 0,
+      "rejected_pairs": 0,
+      "crc32": "79858261",
+      "series": [
+        1
+      ]
+    },
+    "all_crc_valid": true
+  },
+  "button": {
+    "inputs": 6,
+    "outputs": 6,
+    "paired": 6,
+    "latency_ms": {
+      "n": 6,
+      "min": 29.287925,
+      "avg": 29.457695833333332,
+      "max": 29.6108
+    }
+  },
+  "measure": [
+    {
+      "us": 187113000,
+      "elapsed_us": 186040000,
+      "busy_us": 19376000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 1352,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 0,
+      "hal_ms": 187113,
+      "resolution_us": 1000
+    }
+  ],
+  "tasks": []
+}

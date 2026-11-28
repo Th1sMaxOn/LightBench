@@ -1,0 +1,562 @@
+{
+  "lab3": {
+    "physical_lines": 2452,
+    "files": 30,
+    "inventory": {
+      "firmware/App/bench.c": {
+        "lines": 93,
+        "sha256": "79ae61f8b46846227bb15f3689aca4a37217e19c57ac563a72033f0be31dc36a"
+      },
+      "firmware/App/bench.h": {
+        "lines": 34,
+        "sha256": "449f6b5649dd0f285007776a60906996f287e67b3ea02a276e1a4bdc09fdc027"
+      },
+      "firmware/App/point_store.c": {
+        "lines": 83,
+        "sha256": "9f54e353e0634eeeee1eb1abfe7f517cbf644583d2afe44799385f6fdd9b62c8"
+      },
+      "firmware/App/point_store.h": {
+        "lines": 25,
+        "sha256": "cc3d6294f8d7f81027542566a2c4ccc2a99a3d4f147d43d074f29cbeae2409b1"
+      },
+      "firmware/App/pose.c": {
+        "lines": 16,
+        "sha256": "1dcc5ea0e82aecd492a4601b5974c47631b041cfe19299cc285e8d7bade914b9"
+      },
+      "firmware/App/pose.h": {
+        "lines": 7,
+        "sha256": "0b650b80bef258bd629931008a7482673dada5799a021863237a3b0635eba581"
+      },
+      "firmware/App/protocol.c": {
+        "lines": 29,
+        "sha256": "ee1d3839b5bef1575db947efe85b49e201f446c5d334ab7b8db4be2fc2b2a541"
+      },
+      "firmware/App/protocol.h": {
+        "lines": 14,
+        "sha256": "17e2f0419c7d6641b7d8c9dafca5d43fb62066e931ccf4cbf18e7b05e10db419"
+      },
+      "firmware/App/records.c": {
+        "lines": 43,
+        "sha256": "4a5d72478eed596fddfa229b4ec21ebccf2947918d7052e96cbab22525b24959"
+      },
+      "firmware/App/records.h": {
+        "lines": 30,
+        "sha256": "6546e98c24d25e52bb3aeff8f26d9e419be6682a204d48e24f17f97db6ec9f4a"
+      },
+      "firmware/Core/Src/main.c": {
+        "lines": 319,
+        "sha256": "3a763357ff1ca04e8bbd52cca6a625783df5f290bb25b18a740daabba60345dd"
+      },
+      "firmware/Core/Src/stm32c0xx_hal_msp.c": {
+        "lines": 223,
+        "sha256": "de53fb412596c3893f187ee37c5b352b7943fa6bc69267ad9a87343d52dba586"
+      },
+      "firmware/Core/Src/stm32c0xx_it.c": {
+        "lines": 162,
+        "sha256": "98e9eb2071e3876f88ab6118712157b388db0f394a3ff09b66482bc0dedfb6e4"
+      },
+      "firmware/Core/Src/syscalls.c": {
+        "lines": 176,
+        "sha256": "ab00c3df1417d6249b5c9c13c4e7b926f1fec9cd10961861d3f3c8d34983b913"
+      },
+      "firmware/Core/Src/sysmem.c": {
+        "lines": 82,
+        "sha256": "f147e7fe2397fb2b3e52c4b1c11b2c133cdd319bd8125c86e9306fb6bb71436d"
+      },
+      "firmware/Core/Src/system_stm32c0xx.c": {
+        "lines": 228,
+        "sha256": "494f06811540fce3fa6f6cb7b9226cad70ba510c7f49ac114872ee9a9a5065ef"
+      },
+      "firmware/Devices/mpu6050.c": {
+        "lines": 70,
+        "sha256": "aa098133d9f62a96ee8b13c2e3f46d26ea6757f0f770a217e0cd8d1e37d4891b"
+      },
+      "firmware/Devices/mpu6050.h": {
+        "lines": 24,
+        "sha256": "c1e8754f72506b645c86ec7a909aa0a1fc1bbe571b7e571b18ae97de744e7a5f"
+      },
+      "firmware/Platform/board.c": {
+        "lines": 109,
+        "sha256": "ae9bef0d5ce0760b6e571501bb500ee92fa81a5b4d94242b04263a493ca3b99f"
+      },
+      "firmware/Platform/board.h": {
+        "lines": 22,
+        "sha256": "c1f12451065fc00a7bb3e15918ff915e23e474f4995c925ac220a53476e02e1a"
+      },
+      "firmware/Platform/imu_transport.c": {
+        "lines": 88,
+        "sha256": "b988383e86c7b250b5d78f97d23280a9e152b79941ff98ff550bb5be6d3293f2"
+      },
+      "firmware/Platform/internal_flash.c": {
+        "lines": 93,
+        "sha256": "f59807dd57c37494db5a6e28471a57b0aded2f597314c62eb432f6251d631d6b"
+      },
+      "firmware/Platform/lab3_diagnostic.h": {
+        "lines": 24,
+        "sha256": "3cdeb627bc828929c1ef1845792d63c95255ef298df3cf2d7c866259e5f12b5e"
+      },
+      "firmware/Platform/light_input.c": {
+        "lines": 32,
+        "sha256": "aa241d69782672254d61e7566c7003af0a322b20fb4bc44a0f34b078cb4c03b5"
+      },
+      "firmware/Platform/light_input.h": {
+        "lines": 24,
+        "sha256": "32c3e0ae44f40c9ee214943ffffa63ec3ea9e79c393ef40aae6b987606086e64"
+      },
+      "firmware/Platform/measurement.c": {
+        "lines": 21,
+        "sha256": "2cf8b746c006116bc62c9bc6ffefd6ec33f7eb02179654136729c232b4d34b70"
+      },
+      "firmware/Platform/measurement.h": {
+        "lines": 10,
+        "sha256": "4427eef32c89136efb1e728a4c17ff48f5aa111aa52dcfe1c00e77d633ec224b"
+      },
+      "firmware/Platform/runtime.c": {
+        "lines": 293,
+        "sha256": "b7d02ebf42573c37ef37a0126ea0a02d8f05ad18ded9ca92443812beb0614b19"
+      },
+      "firmware/Platform/runtime.h": {
+        "lines": 5,
+        "sha256": "d1a84aa6d3513bbb3bc4c6c74b126fede67e765c97c95887ca7b9ba65c873647"
+      },
+      "firmware/Platform/serial_tx.c": {
+        "lines": 73,
+        "sha256": "abd304715deea911e7e425fdd359745c3c5a65c400b9ae4bd02068a6f099893f"
+      }
+    }
+  },
+  "lab4": {
+    "physical_lines": 2971,
+    "files": 35,
+    "inventory": {
+      "firmware/App/bench.c": {
+        "lines": 93,
+        "sha256": "79ae61f8b46846227bb15f3689aca4a37217e19c57ac563a72033f0be31dc36a"
+      },
+      "firmware/App/bench.h": {
+        "lines": 34,
+        "sha256": "449f6b5649dd0f285007776a60906996f287e67b3ea02a276e1a4bdc09fdc027"
+      },
+      "firmware/App/point_store.c": {
+        "lines": 83,
+        "sha256": "9f54e353e0634eeeee1eb1abfe7f517cbf644583d2afe44799385f6fdd9b62c8"
+      },
+      "firmware/App/point_store.h": {
+        "lines": 25,
+        "sha256": "cc3d6294f8d7f81027542566a2c4ccc2a99a3d4f147d43d074f29cbeae2409b1"
+      },
+      "firmware/App/pose.c": {
+        "lines": 16,
+        "sha256": "1dcc5ea0e82aecd492a4601b5974c47631b041cfe19299cc285e8d7bade914b9"
+      },
+      "firmware/App/pose.h": {
+        "lines": 7,
+        "sha256": "0b650b80bef258bd629931008a7482673dada5799a021863237a3b0635eba581"
+      },
+      "firmware/App/protocol.c": {
+        "lines": 29,
+        "sha256": "ee1d3839b5bef1575db947efe85b49e201f446c5d334ab7b8db4be2fc2b2a541"
+      },
+      "firmware/App/protocol.h": {
+        "lines": 14,
+        "sha256": "17e2f0419c7d6641b7d8c9dafca5d43fb62066e931ccf4cbf18e7b05e10db419"
+      },
+      "firmware/App/records.c": {
+        "lines": 43,
+        "sha256": "4a5d72478eed596fddfa229b4ec21ebccf2947918d7052e96cbab22525b24959"
+      },
+      "firmware/App/records.h": {
+        "lines": 30,
+        "sha256": "6546e98c24d25e52bb3aeff8f26d9e419be6682a204d48e24f17f97db6ec9f4a"
+      },
+      "firmware/Core/Src/main.c": {
+        "lines": 329,
+        "sha256": "bf5e5a37841a1079433c94e1fee98c52da8652171bedf123c62b1c4fb11efba7"
+      },
+      "firmware/Core/Src/stm32c0xx_hal_msp.c": {
+        "lines": 223,
+        "sha256": "de53fb412596c3893f187ee37c5b352b7943fa6bc69267ad9a87343d52dba586"
+      },
+      "firmware/Core/Src/stm32c0xx_it.c": {
+        "lines": 180,
+        "sha256": "2b4a0c3d06889b422d1c29604e343b19258e5c72bd474c7529e703754ba005ee"
+      },
+      "firmware/Core/Src/syscalls.c": {
+        "lines": 176,
+        "sha256": "ab00c3df1417d6249b5c9c13c4e7b926f1fec9cd10961861d3f3c8d34983b913"
+      },
+      "firmware/Core/Src/sysmem.c": {
+        "lines": 82,
+        "sha256": "f147e7fe2397fb2b3e52c4b1c11b2c133cdd319bd8125c86e9306fb6bb71436d"
+      },
+      "firmware/Core/Src/system_stm32c0xx.c": {
+        "lines": 228,
+        "sha256": "494f06811540fce3fa6f6cb7b9226cad70ba510c7f49ac114872ee9a9a5065ef"
+      },
+      "firmware/Devices/mpu6050.c": {
+        "lines": 70,
+        "sha256": "aa098133d9f62a96ee8b13c2e3f46d26ea6757f0f770a217e0cd8d1e37d4891b"
+      },
+      "firmware/Devices/mpu6050.h": {
+        "lines": 24,
+        "sha256": "c1e8754f72506b645c86ec7a909aa0a1fc1bbe571b7e571b18ae97de744e7a5f"
+      },
+      "firmware/Platform/FreeRTOSConfig.h": {
+        "lines": 70,
+        "sha256": "f19802b944896b91bfb8cee635fa2ba0c6785d0f9e833c0b3843286e7ebe9720"
+      },
+      "firmware/Platform/board.c": {
+        "lines": 122,
+        "sha256": "cb1a8d8b74b847b9c9c3525dbd17f14effbb549c042d016dbb1bbb4ef642fa65"
+      },
+      "firmware/Platform/board.h": {
+        "lines": 26,
+        "sha256": "f3c12fa98584ebc26e0d609d5fc31dec10a1061860926926a1862e8e32f1a002"
+      },
+      "firmware/Platform/imu_transport.c": {
+        "lines": 93,
+        "sha256": "dc4bdc78097f5cfda11ac6ab551caa6d02d3a46225556e1079943804300198d8"
+      },
+      "firmware/Platform/internal_flash.c": {
+        "lines": 93,
+        "sha256": "f59807dd57c37494db5a6e28471a57b0aded2f597314c62eb432f6251d631d6b"
+      },
+      "firmware/Platform/lab3_diagnostic.h": {
+        "lines": 24,
+        "sha256": "3cdeb627bc828929c1ef1845792d63c95255ef298df3cf2d7c866259e5f12b5e"
+      },
+      "firmware/Platform/light_input.c": {
+        "lines": 32,
+        "sha256": "aa241d69782672254d61e7566c7003af0a322b20fb4bc44a0f34b078cb4c03b5"
+      },
+      "firmware/Platform/light_input.h": {
+        "lines": 24,
+        "sha256": "32c3e0ae44f40c9ee214943ffffa63ec3ea9e79c393ef40aae6b987606086e64"
+      },
+      "firmware/Platform/measurement.c": {
+        "lines": 55,
+        "sha256": "7ad8a21611c152baaffccafc2a4ed4b0041e96a0d1b05acce55b5640ebc6bcfd"
+      },
+      "firmware/Platform/measurement.h": {
+        "lines": 11,
+        "sha256": "7e67665430bd2938d25ae54af3841e474d337d39c1290aeb4d2652542f047030"
+      },
+      "firmware/Platform/rtos.c": {
+        "lines": 130,
+        "sha256": "de966cf2f95036614a8df47c9282631baaa89049a8af26ec00239a1c4f9b39f6"
+      },
+      "firmware/Platform/rtos.h": {
+        "lines": 14,
+        "sha256": "5a5592c9f8ac6bcd8b5b9acf15157ab3a2b56fa5befa56c1b612b689743ba191"
+      },
+      "firmware/Platform/runtime.c": {
+        "lines": 434,
+        "sha256": "e2c4d4ff2a35d449c3d9ade78e86bc151a1125fe0fa4d167883e68b5402adc20"
+      },
+      "firmware/Platform/runtime.h": {
+        "lines": 5,
+        "sha256": "d1a84aa6d3513bbb3bc4c6c74b126fede67e765c97c95887ca7b9ba65c873647"
+      },
+      "firmware/Platform/serial_tx.c": {
+        "lines": 108,
+        "sha256": "9648bc68d495fa498a495d596db4fffa5729b5c5ba25272075d0b262216fc8f4"
+      },
+      "firmware/Platform/text_format.c": {
+        "lines": 37,
+        "sha256": "a734797e2ebc2ff6d88c1841a4e3334b3c60e107c0f95db547ef24f2aee69d09"
+      },
+      "firmware/Platform/text_format.h": {
+        "lines": 7,
+        "sha256": "9fb39413a26390d5a93aff1aebce5db17a469778379046a3060f0495d5516ea2"
+      }
+    }
+  },
+  "lab5": {
+    "physical_lines": 3904,
+    "files": 45,
+    "inventory": {
+      "firmware/App/ao.h": {
+        "lines": 30,
+        "sha256": "ca50aa4d185a0acefe3b29b100cbb8a60e2e5259da69b907fdd9e275fac9e912"
+      },
+      "firmware/App/ao_bench.c": {
+        "lines": 217,
+        "sha256": "3b6e89b832be19a357f5a17805c132d7a646e2519ef2219417afd19a911f71b5"
+      },
+      "firmware/App/ao_light.c": {
+        "lines": 56,
+        "sha256": "b4f394f4c9f176aa77efdacdd08473b3080c8f8d95358c8f151bd173c7d347db"
+      },
+      "firmware/App/ao_pose.c": {
+        "lines": 128,
+        "sha256": "a5003bc5f114e3f4935c47ef44025ce849a5c6734e26e2162adf4056c3600693"
+      },
+      "firmware/App/ao_start.c": {
+        "lines": 22,
+        "sha256": "eafeb19dcca5809bfbb9e8ee820c46766c219a31d9d00be774a691bfb5c75e8d"
+      },
+      "firmware/App/bench.c": {
+        "lines": 93,
+        "sha256": "79ae61f8b46846227bb15f3689aca4a37217e19c57ac563a72033f0be31dc36a"
+      },
+      "firmware/App/bench.h": {
+        "lines": 34,
+        "sha256": "449f6b5649dd0f285007776a60906996f287e67b3ea02a276e1a4bdc09fdc027"
+      },
+      "firmware/App/point_store.c": {
+        "lines": 95,
+        "sha256": "3684fb6fe6833cb93c90000dd3e340d361f09906ace507a071b63f3e226df9aa"
+      },
+      "firmware/App/point_store.h": {
+        "lines": 34,
+        "sha256": "35bdce01e2bfd511c33a9fddeefe64f239a308e8126fb8666df35cb64da4348c"
+      },
+      "firmware/App/pose.c": {
+        "lines": 16,
+        "sha256": "1dcc5ea0e82aecd492a4601b5974c47631b041cfe19299cc285e8d7bade914b9"
+      },
+      "firmware/App/pose.h": {
+        "lines": 7,
+        "sha256": "0b650b80bef258bd629931008a7482673dada5799a021863237a3b0635eba581"
+      },
+      "firmware/App/protocol.c": {
+        "lines": 30,
+        "sha256": "1132ff89bba59c8ad28fd024b8a9baa4e60392b6d736f4f9508b7e90febb7f37"
+      },
+      "firmware/App/protocol.h": {
+        "lines": 15,
+        "sha256": "7914b8f4ea7534c4efe895c847a536abee1c86660e4689c7e564d5c40d788aa7"
+      },
+      "firmware/App/records.c": {
+        "lines": 43,
+        "sha256": "4a5d72478eed596fddfa229b4ec21ebccf2947918d7052e96cbab22525b24959"
+      },
+      "firmware/App/records.h": {
+        "lines": 30,
+        "sha256": "6546e98c24d25e52bb3aeff8f26d9e419be6682a204d48e24f17f97db6ec9f4a"
+      },
+      "firmware/Core/Src/main.c": {
+        "lines": 348,
+        "sha256": "79cc6b7adb793e82b2c68cfcec2cea17dd0552e5c420f37c8ba1ca8728a26bcd"
+      },
+      "firmware/Core/Src/stm32c0xx_hal_msp.c": {
+        "lines": 223,
+        "sha256": "de53fb412596c3893f187ee37c5b352b7943fa6bc69267ad9a87343d52dba586"
+      },
+      "firmware/Core/Src/stm32c0xx_it.c": {
+        "lines": 183,
+        "sha256": "908459294d200f239086b7960d73582d033072aa1b8d520960266da39710102e"
+      },
+      "firmware/Core/Src/syscalls.c": {
+        "lines": 176,
+        "sha256": "ab00c3df1417d6249b5c9c13c4e7b926f1fec9cd10961861d3f3c8d34983b913"
+      },
+      "firmware/Core/Src/sysmem.c": {
+        "lines": 82,
+        "sha256": "f147e7fe2397fb2b3e52c4b1c11b2c133cdd319bd8125c86e9306fb6bb71436d"
+      },
+      "firmware/Core/Src/system_stm32c0xx.c": {
+        "lines": 228,
+        "sha256": "494f06811540fce3fa6f6cb7b9226cad70ba510c7f49ac114872ee9a9a5065ef"
+      },
+      "firmware/Devices/imu_async.c": {
+        "lines": 44,
+        "sha256": "b62c3a1028c0f83661f2612d01083dcab9201c52602e6695bcc418462efaaff5"
+      },
+      "firmware/Devices/imu_async.h": {
+        "lines": 17,
+        "sha256": "30c41b6f4c8462514ee437098e2a7c0a04bef64b0bf137dbe2402e8ef9c138f0"
+      },
+      "firmware/Devices/mpu6050.c": {
+        "lines": 70,
+        "sha256": "aa098133d9f62a96ee8b13c2e3f46d26ea6757f0f770a217e0cd8d1e37d4891b"
+      },
+      "firmware/Devices/mpu6050.h": {
+        "lines": 24,
+        "sha256": "c1e8754f72506b645c86ec7a909aa0a1fc1bbe571b7e571b18ae97de744e7a5f"
+      },
+      "firmware/Platform/FreeRTOSConfig.h": {
+        "lines": 79,
+        "sha256": "cf96142539371378aacae3902c8a90f348a3c97b0756485849231ab39a6e1ea3"
+      },
+      "firmware/Platform/board.c": {
+        "lines": 122,
+        "sha256": "cb1a8d8b74b847b9c9c3525dbd17f14effbb549c042d016dbb1bbb4ef642fa65"
+      },
+      "firmware/Platform/board.h": {
+        "lines": 26,
+        "sha256": "f3c12fa98584ebc26e0d609d5fc31dec10a1061860926926a1862e8e32f1a002"
+      },
+      "firmware/Platform/imu_transport.c": {
+        "lines": 93,
+        "sha256": "dc4bdc78097f5cfda11ac6ab551caa6d02d3a46225556e1079943804300198d8"
+      },
+      "firmware/Platform/internal_flash.c": {
+        "lines": 93,
+        "sha256": "f59807dd57c37494db5a6e28471a57b0aded2f597314c62eb432f6251d631d6b"
+      },
+      "firmware/Platform/lab3_diagnostic.h": {
+        "lines": 24,
+        "sha256": "3cdeb627bc828929c1ef1845792d63c95255ef298df3cf2d7c866259e5f12b5e"
+      },
+      "firmware/Platform/light_input.c": {
+        "lines": 32,
+        "sha256": "aa241d69782672254d61e7566c7003af0a322b20fb4bc44a0f34b078cb4c03b5"
+      },
+      "firmware/Platform/light_input.h": {
+        "lines": 24,
+        "sha256": "32c3e0ae44f40c9ee214943ffffa63ec3ea9e79c393ef40aae6b987606086e64"
+      },
+      "firmware/Platform/measurement.c": {
+        "lines": 55,
+        "sha256": "7ad8a21611c152baaffccafc2a4ed4b0041e96a0d1b05acce55b5640ebc6bcfd"
+      },
+      "firmware/Platform/measurement.h": {
+        "lines": 11,
+        "sha256": "7e67665430bd2938d25ae54af3841e474d337d39c1290aeb4d2652542f047030"
+      },
+      "firmware/Platform/qp_config.h": {
+        "lines": 10,
+        "sha256": "d091f612fb796aed61865bc8aad908635359f050f2ba15171ccfd3614f7c4d5e"
+      },
+      "firmware/Platform/qpc_bsp.c": {
+        "lines": 323,
+        "sha256": "e9b5ce78599fceb8ea91496162843ae043712cba5e1d9ae488d4c8d3c081f0a8"
+      },
+      "firmware/Platform/qpc_bsp.h": {
+        "lines": 32,
+        "sha256": "3da0699052b6f03d5acaaf763de60a0f9c31c381b823eb175e81b2f1df216b1b"
+      },
+      "firmware/Platform/rtos.c": {
+        "lines": 130,
+        "sha256": "de966cf2f95036614a8df47c9282631baaa89049a8af26ec00239a1c4f9b39f6"
+      },
+      "firmware/Platform/rtos.h": {
+        "lines": 14,
+        "sha256": "5a5592c9f8ac6bcd8b5b9acf15157ab3a2b56fa5befa56c1b612b689743ba191"
+      },
+      "firmware/Platform/runtime.c": {
+        "lines": 434,
+        "sha256": "e2c4d4ff2a35d449c3d9ade78e86bc151a1125fe0fa4d167883e68b5402adc20"
+      },
+      "firmware/Platform/runtime.h": {
+        "lines": 5,
+        "sha256": "d1a84aa6d3513bbb3bc4c6c74b126fede67e765c97c95887ca7b9ba65c873647"
+      },
+      "firmware/Platform/serial_tx.c": {
+        "lines": 108,
+        "sha256": "9648bc68d495fa498a495d596db4fffa5729b5c5ba25272075d0b262216fc8f4"
+      },
+      "firmware/Platform/text_format.c": {
+        "lines": 37,
+        "sha256": "a734797e2ebc2ff6d88c1841a4e3334b3c60e107c0f95db547ef24f2aee69d09"
+      },
+      "firmware/Platform/text_format.h": {
+        "lines": 7,
+        "sha256": "9fb39413a26390d5a93aff1aebce5db17a469778379046a3060f0495d5516ea2"
+      }
+    }
+  },
+  "method": "Samefourdirectories .c/.h physicalsource lines includingcomments/blanks/conditionalfallbacks. Excludesvendor/standalone diagnostics. Measuredsourcearchives, notcurrentHEAD. ThisisnotcompiledLOCnorcyclomaticcomplexity.",
+  "HSM": {
+    "states_including_superstates_excluding_initial": 11,
+    "Q_TRAN_macro_occurrences": 19,
+    "initial_or_Q_INIT_transitions": 6,
+    "trigger_level_noninitial_transitions": 13,
+    "basis": "Bench3states2transitions,Light3states3transitions,Pose5states8transitions;ADDRESS/SELFTESTdistincttriggers"
+  },
+  "manual_comparison": {
+    "mutex_and_semaphore_objects_nominal": {
+      "lab3": 0,
+      "lab4": 0,
+      "lab5": 0
+    },
+    "application_task_shared_mutable_state_lab5": {
+      "between_AOs": 0,
+      "BSP_ISR_handoff": [
+        "bus_receive pointer+packetduringIRQfill"
+      ],
+      "instrumentation": [
+        "qpc_rx_lost",
+        "qpc_adc_lost",
+        "qpc_tick_n",
+        "qpc_tick_sum",
+        "qpc_tick_max",
+        "queue_peaks[3]"
+      ],
+      "startup_only": [
+        "running"
+      ],
+      "scope": "Hardware registers/standardframeworkinternals excluded;BSPcriticalsectionboundsownershiphandoff. Do notcountallISR/taskvariablesaszero."
+    },
+    "old_implicit_modes": {
+      "series": 2,
+      "imu_ready": 2,
+      "export": 4,
+      "flash": 7,
+      "adc_ready": 2,
+      "sum": 17,
+      "limits": "DifferentrepresentationthanHSMstatecount;notCartesianstatecount;doesnotproveQPsmaller."
+    },
+    "new_sensor_logical_change_sites": {
+      "lab3": 4,
+      "lab4": 5,
+      "lab5": 5,
+      "lab5_sites": [
+        "driver/IRQadapter",
+        "privateAOstate+handlers",
+        "start/queue/stack/priority",
+        "resultsignal+Benchaggregation",
+        "metrics/trace"
+      ],
+      "scope": "Designestimate;notmeasuredmaintenancetime"
+    }
+  },
+  "shared_mutable_objects_review": {
+    "definition": "One declaredbuffer/array/handle countsone logicalobject. Includeapplication/BSPdatawithoperationalread/writeacrossforeground/tasks/ISR. Excludekernel/QPCinternals,hardware-registers,HALuwTickvendorstate,andinit-onlyhandles. Notanautomaticglobal-variablecount.",
+    "lab3": {
+      "count": 10,
+      "names": [
+        "RX:rx_ring",
+        "RX:rx_head",
+        "RX:rx_tail",
+        "RX:rx_overflow",
+        "TX:buffer",
+        "TX:head",
+        "TX:tail",
+        "TX:in_flight",
+        "TX:start_fault",
+        "HAL_UART_handle:huart2"
+      ]
+    },
+    "lab4": {
+      "count": 11,
+      "names": [
+        "RX:rx_ring",
+        "RX:rx_head",
+        "RX:rx_tail",
+        "RX:rx_overflow",
+        "TX:buffer",
+        "TX:head",
+        "TX:tail",
+        "rtos:irq_at",
+        "rtos:tick_n",
+        "rtos:tick_sum",
+        "rtos:tick_max"
+      ]
+    },
+    "lab5": {
+      "count": 7,
+      "names": [
+        "qpc_rx_lost",
+        "qpc_adc_lost",
+        "qpc_tick_n",
+        "qpc_tick_sum",
+        "qpc_tick_max",
+        "queue_peaks[3]",
+        "bus_receive"
+      ]
+    },
+    "basis": "Manualreader/writerreviewofactualselectedconditionalbranches;QPringdataisprivateBenchandhandoffeventsareexcludedframeworkownership,notconcurrentapplicationstate."
+  }
+}

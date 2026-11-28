@@ -1,0 +1,7 @@
+[wokwi]
+version=1
+firmware='firmware.hex'
+elf='firmware.elf'
+rfc2217ServerPort=48444
+vcdFile='capture.vcd'
+gdbServerPort=48445

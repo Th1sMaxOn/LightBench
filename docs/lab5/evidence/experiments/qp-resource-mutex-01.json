@@ -1,0 +1,21 @@
+{
+  "status": "verified",
+  "scope": "Controlled10ms hold +40ms medium work, isolated diagnostic, NOT productS3/actualflash",
+  "ELF": "f86ef35972275cfcde8f763727bb92b4ab9b7081a2c73fc3c6fe435841765cff",
+  "repetitions": 30,
+  "wait_us": {
+    "min": 10000,
+    "mean": 10000,
+    "max": 10000
+  },
+  "summary": "RESOURCE mode=8 repetitions=30 hold_ms=10 medium_ms=40 interval_min_ms=20 interval_max_ms=20 sensor_queue_peak=1 fixture=controlled_not_flash_write",
+  "wire": "800c634452e0ebbec4c6cb321d73ba743186a929a02fba7684b5017c0573d8b0",
+  "vcd_duration_s": 169.166766775,
+  "evidence": "wire/uart-sweep-wire.json",
+  "method": "WAIT1msHALtime; separateVCDsampleedgeanalysisrequiredforfinejitter",
+  "limits": [
+    "Mutexhaspriorityinheritance; noimprovementinthiscontrolledcase",
+    "Realflashprogramfailedinproduct;10msholdisnotflashlatency",
+    "NotfullS3workload"
+  ]
+}

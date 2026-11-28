@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "author": "LightBench",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 30,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic",
+      "top": -100,
+      "left": 520,
+      "attrs": {
+        "channelNames": "TASK0,TASK1,UART_TX,UNUSED,TICK,UART_RX,SAMPLE_EDGE,UNUSED2",
+        "bufferSize": "8000000",
+        "triggerMode": "off"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "logic:D2",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA1",
+      "logic:D3",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB4",
+      "logic:D4",
+      "green",
+      []
+    ],
+    [
+      "nucleo:GND.1",
+      "logic:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB0",
+      "logic:D6",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PB1",
+      "logic:D7",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D5",
+      "",
+      []
+    ],
+    [
+      "nucleo:PC6",
+      "logic:D0",
+      "",
+      []
+    ],
+    [
+      "nucleo:PC7",
+      "logic:D1",
+      "",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

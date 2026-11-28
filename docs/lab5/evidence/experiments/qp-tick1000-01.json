@@ -1,0 +1,123 @@
+{
+  "status": "verified",
+  "scope": "Independent QTimeEvt20ms diagnostic, not full product",
+  "ELF": "458627f39b061d695a521cc103d4c621bc414537f76567b00cb9ae3be8a7f6b6",
+  "tick_hz": 1000,
+  "last_mcu_metrics": {
+    "mode": 2,
+    "ms": 35006,
+    "tick_hz": 1000,
+    "ticks": 35000,
+    "attempts": 0,
+    "drop": 0,
+    "light": 1750,
+    "bench": 0,
+    "pool_free": 32,
+    "pool_min": 32,
+    "interval_min_ms": 19,
+    "interval_max_ms": 21,
+    "queue_bench": 1,
+    "queue_light": 1
+  },
+  "tasks": [
+    {
+      "name": "BenchD",
+      "runtime_us": 594000,
+      "free_bytes": 760
+    },
+    {
+      "name": "IDLE",
+      "runtime_us": 33942000,
+      "free_bytes": 272
+    },
+    {
+      "name": "PoseD",
+      "runtime_us": 0,
+      "free_bytes": 648
+    },
+    {
+      "name": "LightD",
+      "runtime_us": 470000,
+      "free_bytes": 600
+    }
+  ],
+  "vcd_sha256": "2a30ea6e34c2df45411def402f59c3015417ce1f1544855caa19bb11f2b1d49e",
+  "vcd_duration_ms": 90616.80655,
+  "analysis_window_ns": [
+    1000000000,
+    35000000000
+  ],
+  "sample_edge_interval_ms": {
+    "n": 1699,
+    "min": 19.940625,
+    "mean": 19.99954964685109,
+    "median": 19.999475,
+    "max": 20.05905
+  },
+  "sample_absolute_jitter_ms": {
+    "n": 1699,
+    "min": 0.0,
+    "mean": 0.0028900235432604373,
+    "median": 0.0008499999999997954,
+    "max": 0.05937499999999929
+  },
+  "tick_marker_period_ms": {
+    "n": 33999,
+    "min": 0.997975,
+    "mean": 0.9999791662990087,
+    "median": 0.999975,
+    "max": 1.000225
+  },
+  "tick_ISR_wall_width_us": {
+    "n": 34000,
+    "min": 30.6,
+    "mean": 34.85028529411765,
+    "median": 31.75,
+    "max": 149.625
+  },
+  "tick_marker_duty_percent": 3.485028529411765,
+  "task_context_wall_percent": {
+    "Idle": 97.2615568382353,
+    "BenchD": 1.7400678676470587,
+    "LightD": 0.998375294117647,
+    "PoseD": 0.0
+  },
+  "task_context_segment_us": {
+    "Idle": {
+      "n": 1701,
+      "min": 2238.825,
+      "mean": 19440.875558495,
+      "median": 19801.075,
+      "max": 19859.35
+    },
+    "BenchD": {
+      "n": 34,
+      "min": 17072.625,
+      "mean": 17400.678676470587,
+      "median": 17420.85,
+      "max": 17515.25
+    },
+    "LightD": {
+      "n": 1700,
+      "min": 189.25,
+      "mean": 199.6750588235294,
+      "median": 198.5,
+      "max": 204.45
+    },
+    "PoseD": {
+      "n": 0
+    }
+  },
+  "method": [
+    "Every SAMPLE toggles PB0; both polarities count as sample edges.",
+    "PB4 brackets xPortSysTickHandler, including QP tick hook and any preemption.",
+    "Window1..35s VCD excludes startup and final task-stat print. Runtime_us is derived from1ms HAL clock."
+  ],
+  "limits": [
+    "GPIO/VCD is a second model timeline, not independent physical calibration.",
+    "Tick marker duty is this ISR interval, not total kernel/framework overhead.",
+    "Task context intervals include interrupts; do not add tick duty to context percentages. A segment can contain multiple RTC steps.",
+    "The20ms period is divisible by both tick periods; off-grid deadline latency is not measured.",
+    "Stacks are per-task watermarks, not a simultaneous peak; MSP is not measured in this diagnostic."
+  ]
+}

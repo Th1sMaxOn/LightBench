@@ -1,0 +1,40 @@
+{
+  "level": "simulator-isolated-diagnostic",
+  "scope": "NotproductFR",
+  "status": "verified",
+  "ELF": "465748ab34cf7fadf6eee42bf59543064079c00f3893bf93c7ae55e248469b46",
+  "last_metrics": {
+    "mode": 11,
+    "ms": 60206,
+    "round": 60,
+    "sensor_n": 3010,
+    "sensor_max_ms": 21,
+    "alarm_n": 1200,
+    "alarm_max_ms": 167,
+    "bus_max_ms": 0,
+    "stop_max_ms": 0,
+    "stopped": 0,
+    "queue_bench": 4,
+    "queue_light": 1,
+    "queue_pose": 0
+  },
+  "fatal_lines": [],
+  "VCD_duration_ms": 80974.848625,
+  "sample_interval_ms": {
+    "n": 2949,
+    "min": 19.919275,
+    "mean": 19.9995507799254,
+    "max": 20.0987
+  },
+  "sample_analysis_window_ns": [
+    1000000000.0,
+    60000000000.0
+  ],
+  "VCD_sha256": "da92f3650bb1db728b70a5ad15cda2eb57a94ef98407a8f32d3ba298e30a3d98",
+  "limits": [
+    "1msHALforpayloadmetrics; VCDsampleendpointsindependentlydecoded",
+    "DiagnosticUARTemitblocksreportingAO;ALARMdelayincludesitsserialization",
+    "200msresourcebusyissurrogate;actualproductflashdidnotcommit",
+    "LOG_DONElatencynotdirectlycounteredin01; affected02measurementplanned"
+  ]
+}

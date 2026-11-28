@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "scope": "Mixed ISR/task pool diagnostic, not product",
+  "expected": "DIAG_DONE after35000MCUms",
+  "actual": "DIAG_FATAL mode=1 module=qf_port id=1012 ms=16046 attempts=16033 drop=90 light=15942 bench=15929",
+  "pool_exhaustion": false,
+  "pool_min_before_failure": 7,
+  "evidence": [
+    "uart.raw",
+    "collector.result.json",
+    "stop.json",
+    "inputs.json"
+  ],
+  "elf_sha256": "93439c813abca77de7a46d63b8e75a276c3a5e1cded75702c0c216f411dd672a",
+  "cause": "Unknown. Failure is duplicate freeblock integrity, not empty pool. Compilerflag differential andISR-only recycling are separate required checks."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "scope": "Expected pool exhaustion assertion, separate diagnostic",
+  "pool_blocks": 1,
+  "held_Q_NEW_requests": 2,
+  "actual_module": "qf_dyn",
+  "actual_id": 630,
+  "actual_mcu_ms": 2024,
+  "product_pass": false,
+  "evidence": [
+    "inputs.json",
+    "uart.raw",
+    "stop.json"
+  ]
+}

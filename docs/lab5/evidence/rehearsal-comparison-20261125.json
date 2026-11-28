@@ -1,0 +1,96 @@
+[
+  {
+    "run": "baseline-rehearsal-20261125",
+    "valid_continuity_window_mcu_ms": 186001,
+    "status": "verified",
+    "point_toggles_per_press_in_first_185_vcd_s": [
+      [
+        10000000000,
+        1
+      ],
+      [
+        55000000000,
+        1
+      ],
+      [
+        100000000000,
+        1
+      ],
+      [
+        145000000000,
+        1
+      ]
+    ],
+    "uart_status_count": 188,
+    "end_vcd_s": 267.1960899,
+    "vcd_file_sha256": "fffe2b91f1227c6676bceffa4a6039ee00ea78268d35469ed4211502ed08cc48",
+    "independent_crc_check": [
+      {
+        "rows": 4,
+        "overwritten": 0,
+        "rejected_pairs": 0,
+        "crc32": "79858261",
+        "series": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "run": "rtos-rehearsal-20261125",
+    "valid_continuity_window_mcu_ms": 186002,
+    "status": "verified",
+    "point_toggles_per_press_in_first_185_vcd_s": [
+      [
+        10000000000,
+        1
+      ],
+      [
+        55000000000,
+        1
+      ],
+      [
+        100000000000,
+        1
+      ],
+      [
+        145000000000,
+        1
+      ]
+    ],
+    "uart_status_count": 189,
+    "end_vcd_s": 1557.81511475,
+    "vcd_file_sha256": "382e3602b72027351bab4923c7ca81e998ad7067711a7ba28ad1abd6f3ac3390",
+    "independent_crc_check": [
+      {
+        "rows": 4,
+        "overwritten": 0,
+        "rejected_pairs": 0,
+        "crc32": "b03380f9",
+        "series": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "run": "qpc-rehearsal-20261125",
+    "valid_continuity_window_mcu_ms": 6526,
+    "status": "failed",
+    "point_toggles_per_press_in_first_185_vcd_s": [
+      [
+        10000000000,
+        1
+      ],
+      [
+        55000000000,
+        0
+      ]
+    ],
+    "uart_status_count": 8,
+    "end_vcd_s": 58.137366375,
+    "vcd_file_sha256": "5a82b4974c86ad8552ba004a246cbfff579c45553f108cf57fae38dc9e14d05b",
+    "canonical_export": "absent",
+    "failure": "FATAL kind=qp detail=qf_port value=1012 ms=28158 task=Pose\r"
+  }
+]

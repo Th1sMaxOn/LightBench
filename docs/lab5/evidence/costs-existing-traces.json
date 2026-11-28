@@ -1,0 +1,38 @@
+{
+  "qp-tick1000-01": {
+    "tick_to_AO_GPIO_us": {
+      "n": 1700,
+      "min": 174.75,
+      "mean": 176.74805882352942,
+      "max": 234.225
+    },
+    "tick_end_to_Light_context_marker_us": {
+      "n": 1700,
+      "min": 40.5,
+      "mean": 40.60820588235294,
+      "max": 42.45
+    },
+    "evidence": "capture.vcd",
+    "VCD_sha256": "2a30ea6e34c2df45411def402f59c3015417ce1f1544855caa19bb11f2b1d49e",
+    "scope": "ISR/tickentry->HSMsampleaction; lattergap includesPendSV,scheduler,tracehook;NOTpurecontextswitchinstructioncost",
+    "method": "Nearestprecedingtickrise <1ms and correspondingLightcontextentry; commonwindow1..35s"
+  },
+  "qp-tick200-01": {
+    "tick_to_AO_GPIO_us": {
+      "n": 1700,
+      "min": 174.75,
+      "mean": 177.62842647058824,
+      "max": 234.95
+    },
+    "tick_end_to_Light_context_marker_us": {
+      "n": 1700,
+      "min": 40.5,
+      "mean": 40.639117647058825,
+      "max": 42.475
+    },
+    "evidence": "capture.vcd",
+    "VCD_sha256": "0f70b5aea02ae2ecd7244d85d3948acb3cd9b15b3200bde830c317feb3cd46db",
+    "scope": "ISR/tickentry->HSMsampleaction; lattergap includesPendSV,scheduler,tracehook;NOTpurecontextswitchinstructioncost",
+    "method": "Nearestprecedingtickrise <1ms and correspondingLightcontextentry; commonwindow1..35s"
+  }
+}

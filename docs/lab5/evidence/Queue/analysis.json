@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "scope": "Static ISR burst controlled drop experiment, notproduct",
+  "queue_slots": 8,
+  "reserved_slots": 2,
+  "repetitions": 30,
+  "burst_events": 50,
+  "attempts": 1500,
+  "consumed": 180,
+  "dropped": 1320,
+  "queue_peak": 6,
+  "complete_mcu_ms": 35056,
+  "pool_free": 32,
+  "evidence": [
+    "inputs.json",
+    "uart.raw",
+    "stop.json"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "failed",
+  "level": "simulator UART",
+  "reason": "RuntimeError: status ms=10003 series=1 running=1 adc=1 raw=3413 light_ms=9980 imu=1 angle_cdeg=0 pose_ms=9984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=1 store=flash pending=0 committed=0 rejected=128 lost=0 fFATAL kind=qp detail=qf_port value=1012 ms=28158 task=Pose\r",
+  "duration_required_ms": 185000,
+  "mcu_elapsed_ms": 6526,
+  "reset_mcu_ms": 1477,
+  "last_mcu_ms": 8003,
+  "status_count": 8,
+  "max_status_gap_ms": 1000,
+  "continuity": true,
+  "boot_count": 1,
+  "measure": false,
+  "export": false,
+  "elf_sha256": "9c4c644b2ef84925b13ebc3eace16f5ac3707c3d927f9782f1b0d99b6d5592bf",
+  "elf_unchanged": true,
+  "host_s": 30.185868000000482,
+  "commands": [
+    {
+      "latest_mcu_ms": null,
+      "command": "status",
+      "host_s": 0.40182312499382533
+    },
+    {
+      "latest_mcu_ms": 1003,
+      "command": "metrics reset",
+      "host_s": 2.2074759999959497
+    },
+    {
+      "latest_mcu_ms": 1003,
+      "command": "run",
+      "host_s": 2.20748216699576
+    }
+  ],
+  "note": "Flash fault remains a product failure. Successful duration/continuity does not verify FR-12. VCD/export CRC checked separately after simulator stop.",
+  "collector_sha256": "faceae947b87c486d604effb92466749f9670e76bae15f84c5983959756e436f"
+}

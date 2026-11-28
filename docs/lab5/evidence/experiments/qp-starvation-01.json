@@ -1,0 +1,25 @@
+{
+  "level": "simulator-isolated-diagnostic",
+  "scope": "NotproductFR",
+  "status": "verified",
+  "ELF": "ee67e05e34b1e1c6cdff6a5aa8dbdf1dae34fdc00c05184900d5b3e7ddd098b4",
+  "last_metrics": null,
+  "fatal_lines": [
+    "DIAG_FATAL mode=10 module=qf_port id=630 ms=187 attempts=0 drop=0 light=0 bench=0"
+  ],
+  "VCD_duration_ms": 117649.136025,
+  "sample_interval_ms": {
+    "n": 0
+  },
+  "sample_analysis_window_ns": [
+    1000000000.0,
+    60000000000.0
+  ],
+  "VCD_sha256": "dec401ebcad1ed4145f2370ccf0955ceea5eb0f2ec01a289fcd04a4d0bb1a58f",
+  "limits": [
+    "1msHALforpayloadmetrics; VCDsampleendpointsindependentlydecoded",
+    "DiagnosticUARTemitblocksreportingAO;ALARMdelayincludesitsserialization",
+    "200msresourcebusyissurrogate;actualproductflashdidnotcommit",
+    "LOG_DONElatencynotdirectlycounteredin01; affected02measurementplanned"
+  ]
+}

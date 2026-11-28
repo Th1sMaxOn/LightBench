@@ -6,15 +6,15 @@
     {
       "type": "board-st-nucleo-c031c6",
       "id": "nucleo",
-      "top": 0,
-      "left": 0,
+      "top": 52,
+      "left": 242,
       "attrs": {}
     },
     {
       "type": "wokwi-mpu6050",
       "id": "imu",
-      "top": -190,
-      "left": 300,
+      "top": -88,
+      "left": 20,
       "attrs": {
         "accelZ": "1"
       }
@@ -22,8 +22,8 @@
     {
       "type": "wokwi-pushbutton",
       "id": "mark",
-      "top": 185,
-      "left": 390,
+      "top": 264,
+      "left": 103,
       "attrs": {
         "color": "blue",
         "label": "Reference point",
@@ -33,8 +33,8 @@
     {
       "type": "wokwi-photoresistor-sensor",
       "id": "ldr",
-      "top": 25,
-      "left": 390,
+      "top": 92,
+      "left": 17,
       "attrs": {
         "lux": "10"
       }
@@ -42,8 +42,8 @@
     {
       "type": "wokwi-resistor",
       "id": "r1",
-      "top": -185,
-      "left": 100,
+      "top": -100,
+      "left": 130,
       "attrs": {
         "value": "4700"
       }
@@ -51,8 +51,8 @@
     {
       "type": "wokwi-resistor",
       "id": "r2",
-      "top": -150,
-      "left": 100,
+      "top": -62,
+      "left": 130,
       "attrs": {
         "value": "4700"
       }
@@ -60,13 +60,20 @@
     {
       "type": "wokwi-logic-analyzer",
       "id": "logic",
-      "top": 260,
-      "left": -290,
+      "top": 92,
+      "left": 556,
       "attrs": {
-        "channelNames": "SCL,SDA,UART_TX,BUTTON,ADC_MARK,LED,POINT,IMU_MARK",
-        "bufferSize": "4000000",
+        "channelNames": "SCL,SDA,UART_TX,BUTTON,ADC_MARK,UART_RX,POINT,IMU_MARK",
+        "bufferSize": "8000000",
         "triggerMode": "off"
       }
+    },
+    {
+      "type": "chip-events",
+      "id": "events",
+      "top": 281,
+      "left": 510,
+      "attrs": {}
     }
   ],
   "connections": [
@@ -155,18 +162,6 @@
       []
     ],
     [
-      "nucleo:PB8",
-      "logic:D0",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PB9",
-      "logic:D1",
-      "green",
-      []
-    ],
-    [
       "nucleo:PA2",
       "logic:D2",
       "green",
@@ -181,12 +176,6 @@
     [
       "nucleo:PA4",
       "logic:D4",
-      "green",
-      []
-    ],
-    [
-      "nucleo:PA5",
-      "logic:D5",
       "green",
       []
     ],
@@ -218,6 +207,18 @@
       "nucleo:PB1",
       "logic:D7",
       "green",
+      []
+    ],
+    [
+      "events:OUT",
+      "nucleo:PA1",
+      "",
+      []
+    ],
+    [
+      "nucleo:PA3",
+      "logic:D5",
+      "",
       []
     ]
   ],

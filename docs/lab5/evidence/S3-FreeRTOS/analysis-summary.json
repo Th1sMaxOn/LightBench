@@ -1,0 +1,184 @@
+{
+  "folder": "lab4-short-20261125",
+  "fatal": [],
+  "exports": {
+    "count": 324,
+    "last": {
+      "rows": 64,
+      "overwritten": 16,
+      "rejected_pairs": 0,
+      "crc32": "25dc7c9b",
+      "series": [
+        1
+      ]
+    },
+    "all_crc_valid": true
+  },
+  "button": {
+    "inputs": 80,
+    "outputs": 80,
+    "paired": 80,
+    "latency_ms": {
+      "n": 80,
+      "min": 29.667,
+      "avg": 30.88861,
+      "max": 39.944675
+    }
+  },
+  "measure": [
+    {
+      "us": 67116000,
+      "elapsed_us": 66043000,
+      "busy_us": 161000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 784,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 0,
+      "hal_ms": 67117,
+      "resolution_us": 1000
+    },
+    {
+      "us": 114355000,
+      "elapsed_us": 45281000,
+      "busy_us": 15922000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 784,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 0,
+      "hal_ms": 114355,
+      "resolution_us": 1000
+    },
+    {
+      "us": 134136000,
+      "elapsed_us": 65062000,
+      "busy_us": 17277000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 784,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 62,
+      "hal_ms": 134136,
+      "resolution_us": 1000
+    },
+    {
+      "us": 138159000,
+      "elapsed_us": 69085000,
+      "busy_us": 17298000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 784,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 62,
+      "hal_ms": 138159,
+      "resolution_us": 1000
+    }
+  ],
+  "tasks": [
+    {
+      "name": "owner",
+      "runtime_us": 12947000,
+      "free_min_bytes": 392,
+      "priority": 2
+    },
+    {
+      "name": "IDLE",
+      "runtime_us": 46311000,
+      "free_min_bytes": 272,
+      "priority": 0
+    },
+    {
+      "name": "imu",
+      "runtime_us": 6970000,
+      "free_min_bytes": 408,
+      "priority": 3
+    },
+    {
+      "name": "adc",
+      "runtime_us": 888000,
+      "free_min_bytes": 336,
+      "priority": 3
+    },
+    {
+      "name": "owner",
+      "runtime_us": 33159000,
+      "free_min_bytes": 360,
+      "priority": 2
+    },
+    {
+      "name": "IDLE",
+      "runtime_us": 67696000,
+      "free_min_bytes": 272,
+      "priority": 0
+    },
+    {
+      "name": "imu",
+      "runtime_us": 12126000,
+      "free_min_bytes": 408,
+      "priority": 3
+    },
+    {
+      "name": "adc",
+      "runtime_us": 1372000,
+      "free_min_bytes": 336,
+      "priority": 3
+    },
+    {
+      "name": "owner",
+      "runtime_us": 34933000,
+      "free_min_bytes": 360,
+      "priority": 2
+    },
+    {
+      "name": "IDLE",
+      "runtime_us": 83155000,
+      "free_min_bytes": 272,
+      "priority": 0
+    },
+    {
+      "name": "imu",
+      "runtime_us": 14475000,
+      "free_min_bytes": 408,
+      "priority": 3
+    },
+    {
+      "name": "adc",
+      "runtime_us": 1573000,
+      "free_min_bytes": 336,
+      "priority": 3
+    },
+    {
+      "name": "owner",
+      "runtime_us": 35177000,
+      "free_min_bytes": 360,
+      "priority": 2
+    },
+    {
+      "name": "IDLE",
+      "runtime_us": 86532000,
+      "free_min_bytes": 272,
+      "priority": 0
+    },
+    {
+      "name": "imu",
+      "runtime_us": 14877000,
+      "free_min_bytes": 408,
+      "priority": 3
+    },
+    {
+      "name": "adc",
+      "runtime_us": 1573000,
+      "free_min_bytes": 336,
+      "priority": 3
+    }
+  ]
+}

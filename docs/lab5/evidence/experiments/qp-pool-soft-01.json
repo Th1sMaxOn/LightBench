@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "scope": "ISR-only singleblock softallocation/recycle, notproduct",
+  "iterations": 35000,
+  "expected_NULL_second_allocations": 35000,
+  "final_pool_free": 1,
+  "pool_min": 0,
+  "native_interval_mcu_ms": 35050,
+  "fatal": false,
+  "last_DIAG": "DIAG mode=6 ms=35006 tick_hz=1000 ticks=35000 attempts=35000 drop=35000 light=0 bench=0 pool_free=1 pool_min=0 interval_min_ms=4294967295 interval_max_ms=0 queue_bench=1 queue_light=0",
+  "tasks": [
+    "DIAG_TASK name=BenchD runtime_us=642000 free_bytes=760",
+    "DIAG_TASK name=IDLE runtime_us=34357000 free_bytes=272",
+    "DIAG_TASK name=PoseD runtime_us=0 free_bytes=648",
+    "DIAG_TASK name=LightD runtime_us=7000 free_bytes=904"
+  ],
+  "evidence": [
+    "inputs.json",
+    "uart.raw",
+    "collector.result.json",
+    "stop.json"
+  ],
+  "limitation": "interval_min_ms4294967295 is unused empty-sample sentinel, notmeasuredinterval; noLightSamples inmode6"
+}

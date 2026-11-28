@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-25",
+  "method": "1 ns VCD, same synthetic target and SDA hold, compare first IMU completion and ADC start spacing, before any later command/debug injection",
+  "limits": [
+    "No ADC fault injected in QP/C",
+    "Later selftest/retries reported separately",
+    "Matched GPIO window; Lab 3/4 full debug trials retained separately"
+  ],
+  "results": [
+    {
+      "run": "lab3-fault-20261125",
+      "ELF": "962ff5e43d9df2e390ab5515427a2136aa1a5a55673683e049c90bd9fd89931f",
+      "VCD": "1436b1e469b20a831fc2b71e9f0824c967e68e7a581987d4e8e999602d03c0ee",
+      "UART": "7a457be9830c7a19b5d27119098eea92c19cd9b8905111cc195a819101c8025c",
+      "fault_start_ns": 10000000000,
+      "fault_end_ns": 13000000000,
+      "continuous_sda_low": true,
+      "adc_starts_during_hold": 150,
+      "adc_max_interval_ms_during_hold": 21.458375,
+      "imu_first_start_after_release_ms": 21.30055,
+      "imu_first_end_after_release_ms": 23.205775,
+      "last_imu_start_ns": 137938714050,
+      "last_vcd_transition_ns": 137960129450
+    },
+    {
+      "run": "lab4-fault-20261125",
+      "ELF": "2a55d38645690ffe0324aa112e727fba6e55c5ad78bad0fcdf9d2c9e638ad36a",
+      "VCD": "89c5d0b9a9a0fface0eb45b66e0acca8d6bfbd99a8d093d2aef4b44f8d2718bc",
+      "UART": "2ce71e937ef679878310e00e4bb60fd9182beb14cb93f88df85e7acdafc65099",
+      "fault_start_ns": 10000000000,
+      "fault_end_ns": 13000000000,
+      "continuous_sda_low": true,
+      "adc_starts_during_hold": 150,
+      "adc_max_interval_ms_during_hold": 21.148375,
+      "imu_first_start_after_release_ms": 35.638825,
+      "imu_first_end_after_release_ms": 37.544125,
+      "last_imu_start_ns": 102750128475,
+      "last_vcd_transition_ns": 102770623575
+    },
+    {
+      "run": "qpc-i2c-paced-20261125",
+      "ELF": "9c4c644b2ef84925b13ebc3eace16f5ac3707c3d927f9782f1b0d99b6d5592bf",
+      "VCD": "322edf11e0379ede32080ebcf25c8d3ceb09ce4ef24892d29c1598210dc43f7c",
+      "UART": "cabcbf0766a1c643b0ec5e1e8e97a5a087ad63f3e3548f6593fa443b76d81c10",
+      "fault_start_ns": 10000000000,
+      "fault_end_ns": 13000000000,
+      "continuous_sda_low": true,
+      "adc_starts_during_hold": 150,
+      "adc_max_interval_ms_during_hold": 20.22575,
+      "imu_first_start_after_release_ms": 64.736025,
+      "imu_first_end_after_release_ms": 69.2308,
+      "last_imu_start_ns": 19924590025,
+      "last_vcd_transition_ns": 48895840750,
+      "selftest_rx_end_ns": 19934241181,
+      "selftest_reply": "selftest adc=1 imu=0 button=ready bus=2 ms=19960",
+      "first_held_fault_mcu_ms": 10010,
+      "recover_probe_mcu_ms": 13042,
+      "invalid_status_mcu_ms": 11021,
+      "subsequent_failed_probes": 23,
+      "subsequent_failed_probe_min_interval_ms": 1039,
+      "no_later_recovery_after_explicit_selftest": true,
+      "last_complete_status_mcu_ms": 36044,
+      "uart_rx_bad_stop": 0,
+      "uart_tx_bad_stop": 0
+    }
+  ]
+}

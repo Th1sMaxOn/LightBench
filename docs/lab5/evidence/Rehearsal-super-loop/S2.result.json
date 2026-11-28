@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "level": "simulator UART",
+  "reason": "mcu_interval_and_outputs",
+  "duration_required_ms": 185000,
+  "mcu_elapsed_ms": 186001,
+  "reset_mcu_ms": 1073,
+  "last_mcu_ms": 187074,
+  "status_count": 188,
+  "max_status_gap_ms": 1000,
+  "continuity": true,
+  "boot_count": 1,
+  "measure": true,
+  "export": true,
+  "elf_sha256": "962ff5e43d9df2e390ab5515427a2136aa1a5a55673683e049c90bd9fd89931f",
+  "elf_unchanged": true,
+  "host_s": 195.31819099999848,
+  "commands": [
+    {
+      "latest_mcu_ms": null,
+      "command": "status",
+      "host_s": 7.2842780420032796
+    },
+    {
+      "latest_mcu_ms": 1045,
+      "command": "metrics reset",
+      "host_s": 8.868120209008339
+    },
+    {
+      "latest_mcu_ms": 1045,
+      "command": "run",
+      "host_s": 8.868133249998209
+    },
+    {
+      "latest_mcu_ms": 187045,
+      "command": "metrics",
+      "host_s": 194.86231170900282
+    },
+    {
+      "latest_mcu_ms": 187045,
+      "command": "status",
+      "host_s": 194.86232754201046
+    },
+    {
+      "latest_mcu_ms": 187045,
+      "command": "export",
+      "host_s": 194.86233733400877
+    }
+  ],
+  "note": "Flash fault remains a product failure. Successful duration/continuity does not verify FR-12. VCD/export CRC checked separately after simulator stop.",
+  "collector_sha256": "faceae947b87c486d604effb92466749f9670e76bae15f84c5983959756e436f"
+}

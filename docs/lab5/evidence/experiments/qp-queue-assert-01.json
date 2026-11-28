@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "scope": "Expected static eventqueue overflow assertion; notproduct",
+  "queue_slots": 8,
+  "actual_attempts": 9,
+  "actual_module": "qf_port",
+  "actual_id": 630,
+  "mcu_ms": 2014,
+  "pool_free_before": 32,
+  "evidence": [
+    "inputs.json",
+    "uart.raw",
+    "stop.json"
+  ]
+}

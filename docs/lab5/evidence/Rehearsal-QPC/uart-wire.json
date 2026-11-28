@@ -1,0 +1,757 @@
+{
+  "source_sha256": "e1426e49770c5f91ba943d9614b1d2ede82b96518a4f75f29698724f936472d1",
+  "duration_s": 222.27362785,
+  "rx_bytes": 18,
+  "rx_bad_stop": 0,
+  "tx_bytes": 24225,
+  "tx_bad_stop": 0,
+  "rx_lines": [
+    {
+      "start_ns": 1475282675,
+      "end_ns": 1476498931,
+      "text": "metrics reset"
+    },
+    {
+      "start_ns": 1483482675,
+      "end_ns": 1483830131,
+      "text": "run"
+    }
+  ],
+  "tx_lines": [
+    {
+      "start_ns": 59496150,
+      "end_ns": 214940756,
+      "text": "project=LightBench build=f801fbe-3e3d19847e54 adc=0 imu=0 button=ready store=flash uart=115200_8N1 clock=TIM14_1ms recovered=0 rejected=128 us=51000"
+    },
+    {
+      "start_ns": 215853950,
+      "end_ns": 248405806,
+      "text": "probe=imu result=0 ms=51"
+    },
+    {
+      "start_ns": 1013834500,
+      "end_ns": 1473914481,
+      "text": "status ms=1003 series=0 running=0 adc=1 raw=3413 light_ms=980 imu=1 angle_cdeg=0 pose_ms=984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 1484068675,
+      "end_ns": 1628582156,
+      "text": "reply=error reason=unknown_command"
+    },
+    {
+      "start_ns": 1630824600,
+      "end_ns": 1742909031,
+      "text": "reply=run result=ok ms=1483"
+    },
+    {
+      "start_ns": 2015816475,
+      "end_ns": 2854885806,
+      "text": "status ms=2003 series=1 running=1 adc=1 raw=3413 light_ms=1980 imu=1 angle_cdeg=0 pose_ms=1984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 3015795750,
+      "end_ns": 3854865081,
+      "text": "status ms=3003 series=1 running=1 adc=1 raw=3413 light_ms=2980 imu=1 angle_cdeg=0 pose_ms=2984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 4015775275,
+      "end_ns": 4854846006,
+      "text": "status ms=4003 series=1 running=1 adc=1 raw=3413 light_ms=3980 imu=1 angle_cdeg=0 pose_ms=3984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 5015755950,
+      "end_ns": 5854826081,
+      "text": "status ms=5003 series=1 running=1 adc=1 raw=3413 light_ms=4980 imu=1 angle_cdeg=0 pose_ms=4984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 6015735275,
+      "end_ns": 6854804206,
+      "text": "status ms=6003 series=1 running=1 adc=1 raw=3413 light_ms=5980 imu=1 angle_cdeg=0 pose_ms=5984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 7015714150,
+      "end_ns": 7854783481,
+      "text": "status ms=7003 series=1 running=1 adc=1 raw=3413 light_ms=6980 imu=1 angle_cdeg=0 pose_ms=6984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 8015693200,
+      "end_ns": 8854762481,
+      "text": "status ms=8003 series=1 running=1 adc=1 raw=3413 light_ms=7980 imu=1 angle_cdeg=0 pose_ms=7984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 9015672425,
+      "end_ns": 9854738081,
+      "text": "status ms=9003 series=1 running=1 adc=1 raw=3413 light_ms=8980 imu=1 angle_cdeg=0 pose_ms=8984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 10015648025,
+      "end_ns": 10862717081,
+      "text": "status ms=10003 series=1 running=1 adc=1 raw=3413 light_ms=9980 imu=1 angle_cdeg=0 pose_ms=9984 flags=0 points=0 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=0 committed=0 rejected=128 lost=0 failed=0"
+    },
+    {
+      "start_ns": 10868307550,
+      "end_ns": 11282708331,
+      "text": "point seq=1 series=1 ms=10026 edge_ms=9996 raw=3413 angle_cdeg=0 flags=0 light_ms=10020 pose_ms=10004"
+    },
+    {
+      "start_ns": 11288298550,
+      "end_ns": 11398706081,
+      "text": "fault=flash seq=0 pending=1"
+    },
+    {
+      "start_ns": 11402619025,
+      "end_ns": 12258688081,
+      "text": "status ms=11003 series=1 running=1 adc=1 raw=3413 light_ms=10980 imu=1 angle_cdeg=0 pose_ms=10984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 12262601275,
+      "end_ns": 13118670331,
+      "text": "status ms=12003 series=1 running=1 adc=1 raw=3413 light_ms=11980 imu=1 angle_cdeg=0 pose_ms=11984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 13122583275,
+      "end_ns": 13970650356,
+      "text": "status ms=13003 series=1 running=1 adc=1 raw=3413 light_ms=12980 imu=1 angle_cdeg=0 pose_ms=12984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 14015562775,
+      "end_ns": 14868311356,
+      "text": "status ms=14003 series=1 running=1 adc=1 raw=3413 light_ms=13980 imu=1 angle_cdeg=0 pose_ms=13984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 15015542550,
+      "end_ns": 15868289131,
+      "text": "status ms=15003 series=1 running=1 adc=1 raw=3413 light_ms=14980 imu=1 angle_cdeg=0 pose_ms=14984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 16015521075,
+      "end_ns": 16870590156,
+      "text": "status ms=16003 series=1 running=1 adc=1 raw=3413 light_ms=15980 imu=1 angle_cdeg=0 pose_ms=15984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 17015500125,
+      "end_ns": 17870569156,
+      "text": "status ms=17003 series=1 running=1 adc=1 raw=3413 light_ms=16980 imu=1 angle_cdeg=0 pose_ms=16984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 18015479350,
+      "end_ns": 18868227956,
+      "text": "status ms=18003 series=1 running=1 adc=1 raw=3413 light_ms=17980 imu=1 angle_cdeg=0 pose_ms=17984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 19015459400,
+      "end_ns": 19868205756,
+      "text": "status ms=19003 series=1 running=1 adc=1 raw=3413 light_ms=18980 imu=1 angle_cdeg=0 pose_ms=18984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 20015437700,
+      "end_ns": 20868185056,
+      "text": "status ms=20003 series=1 running=1 adc=1 raw=3413 light_ms=19980 imu=1 angle_cdeg=0 pose_ms=19984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 21015420750,
+      "end_ns": 21868174356,
+      "text": "status ms=21003 series=1 running=1 adc=1 raw=3413 light_ms=20980 imu=1 angle_cdeg=0 pose_ms=20984 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 22011740300,
+      "end_ns": 22109489631,
+      "text": "fault=imu bus=2 ms=22000"
+    },
+    {
+      "start_ns": 22113402825,
+      "end_ns": 22985511631,
+      "text": "status ms=22003 series=1 running=1 adc=1 raw=3413 light_ms=21980 imu=0 angle_cdeg=invalid pose_ms=22000 flags=2 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 23028449325,
+      "end_ns": 24388442081,
+      "text": "status ms=23012 series=1 running=1 adc=1 raw=3413 light_ms=22980 imu=0 angle_cdeg=invalid pose_ms=22000 flags=26 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 24396355275,
+      "end_ns": 24621437331,
+      "text": "probe=imu result=0 ms=23012"
+    },
+    {
+      "start_ns": 24628350275,
+      "end_ns": 24828433081,
+      "text": "fault=imu bus=2 ms=23039"
+    },
+    {
+      "start_ns": 24836346025,
+      "end_ns": 26621395581,
+      "text": "status ms=24013 series=1 running=1 adc=1 raw=3413 light_ms=24000 imu=0 angle_cdeg=invalid pose_ms=23039 flags=26 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 26628308775,
+      "end_ns": 26853390856,
+      "text": "probe=imu result=0 ms=24052"
+    },
+    {
+      "start_ns": 26861303800,
+      "end_ns": 27061386606,
+      "text": "fault=imu bus=2 ms=24079"
+    },
+    {
+      "start_ns": 27068299550,
+      "end_ns": 28834344606,
+      "text": "status ms=25013 series=1 running=1 adc=1 raw=3413 light_ms=25000 imu=0 angle_cdeg=invalid pose_ms=24079 flags=26 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 28842257550,
+      "end_ns": 29067920856,
+      "text": "probe=imu result=0 ms=25092"
+    },
+    {
+      "start_ns": 29074252800,
+      "end_ns": 29274335356,
+      "text": "fault=imu bus=2 ms=25119"
+    },
+    {
+      "start_ns": 29282248550,
+      "end_ns": 31034298806,
+      "text": "status ms=26013 series=1 running=1 adc=1 raw=3413 light_ms=26000 imu=0 angle_cdeg=invalid pose_ms=25119 flags=26 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 31042211750,
+      "end_ns": 31267874206,
+      "text": "probe=imu result=0 ms=26131"
+    },
+    {
+      "start_ns": 31274206900,
+      "end_ns": 31474289581,
+      "text": "fault=imu bus=2 ms=26159"
+    },
+    {
+      "start_ns": 31482202525,
+      "end_ns": 33234252806,
+      "text": "status ms=27013 series=1 running=1 adc=1 raw=3413 light_ms=27000 imu=0 angle_cdeg=invalid pose_ms=26159 flags=26 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 33242166000,
+      "end_ns": 33467819756,
+      "text": "probe=imu result=0 ms=27171"
+    },
+    {
+      "start_ns": 33474161200,
+      "end_ns": 35169533681,
+      "text": "status ms=28013 series=1 running=1 adc=1 raw=3413 light_ms=28000 imu=1 angle_cdeg=0 pose_ms=28004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 35177125625,
+      "end_ns": 36874177006,
+      "text": "status ms=29013 series=1 running=1 adc=1 raw=3413 light_ms=29000 imu=1 angle_cdeg=0 pose_ms=29004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=0 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 36882090200,
+      "end_ns": 38577141556,
+      "text": "status ms=31013 series=1 running=1 adc=1 raw=3413 light_ms=31000 imu=1 angle_cdeg=0 pose_ms=31004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=1 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 38587625275,
+      "end_ns": 40282106131,
+      "text": "status ms=33013 series=1 running=1 adc=1 raw=3413 light_ms=33000 imu=1 angle_cdeg=0 pose_ms=33004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=2 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 40289340075,
+      "end_ns": 41987641106,
+      "text": "status ms=34013 series=1 running=1 adc=1 raw=3413 light_ms=34000 imu=1 angle_cdeg=0 pose_ms=34004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=2 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 41993984050,
+      "end_ns": 43689355906,
+      "text": "status ms=36013 series=1 running=1 adc=1 raw=3413 light_ms=36000 imu=1 angle_cdeg=0 pose_ms=36004 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=3 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 43696948100,
+      "end_ns": 45393999481,
+      "text": "status ms=38013 series=1 running=1 adc=1 raw=3413 light_ms=38000 imu=1 angle_cdeg=0 pose_ms=38003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=4 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 45401912675,
+      "end_ns": 47096964031,
+      "text": "status ms=39013 series=1 running=1 adc=1 raw=3413 light_ms=39000 imu=1 angle_cdeg=0 pose_ms=39003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=4 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 47107447000,
+      "end_ns": 48801928606,
+      "text": "status ms=41013 series=1 running=1 adc=1 raw=3413 light_ms=40999 imu=1 angle_cdeg=0 pose_ms=41003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=5 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 48809165050,
+      "end_ns": 50507461931,
+      "text": "status ms=43013 series=1 running=1 adc=1 raw=3413 light_ms=42999 imu=1 angle_cdeg=0 pose_ms=43003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=6 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 50513806125,
+      "end_ns": 52209174981,
+      "text": "status ms=45013 series=1 running=1 adc=1 raw=3413 light_ms=44999 imu=1 angle_cdeg=0 pose_ms=45003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=7 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 52216770675,
+      "end_ns": 53913824056,
+      "text": "status ms=46013 series=1 running=1 adc=1 raw=3413 light_ms=45999 imu=1 angle_cdeg=0 pose_ms=46003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=7 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 53921736750,
+      "end_ns": 55616788356,
+      "text": "status ms=48013 series=1 running=1 adc=1 raw=3413 light_ms=47999 imu=1 angle_cdeg=0 pose_ms=48003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=8 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 55627269575,
+      "end_ns": 57321752931,
+      "text": "status ms=50013 series=1 running=1 adc=1 raw=3413 light_ms=49999 imu=1 angle_cdeg=0 pose_ms=50003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=9 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 57328983125,
+      "end_ns": 59027287356,
+      "text": "status ms=51013 series=1 running=1 adc=1 raw=3413 light_ms=50999 imu=1 angle_cdeg=0 pose_ms=51003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=9 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 59033626550,
+      "end_ns": 60736678081,
+      "text": "status ms=53013 series=1 running=1 adc=1 raw=3413 light_ms=52999 imu=1 angle_cdeg=0 pose_ms=53003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=10 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 60747164800,
+      "end_ns": 62448964331,
+      "text": "status ms=55013 series=1 running=1 adc=1 raw=3413 light_ms=54999 imu=1 angle_cdeg=0 pose_ms=55003 flags=0 points=1 overwritten=0 rx_lost=0 tx_lost=11 store=flash pending=1 committed=0 rejected=128 lost=0 failed=1"
+    },
+    {
+      "start_ns": 62456553525,
+      "end_ns": 64161604931,
+      "text": "status ms=56013 series=1 running=1 adc=1 raw=3413 light_ms=55999 imu=1 angle_cdeg=0 pose_ms=56003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=12 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 64168841125,
+      "end_ns": 65873569106,
+      "text": "status ms=58013 series=1 running=1 adc=1 raw=3413 light_ms=57999 imu=1 angle_cdeg=0 pose_ms=58003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=13 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 65881482050,
+      "end_ns": 67587108031,
+      "text": "status ms=60013 series=1 running=1 adc=1 raw=3413 light_ms=59999 imu=1 angle_cdeg=0 pose_ms=60003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=14 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 67593446475,
+      "end_ns": 69296501606,
+      "text": "status ms=62013 series=1 running=1 adc=1 raw=3413 light_ms=61999 imu=1 angle_cdeg=0 pose_ms=62003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=15 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 69306993575,
+      "end_ns": 71027470606,
+      "text": "status ms=63013 series=1 running=1 adc=1 raw=3413 light_ms=62999 imu=1 angle_cdeg=0 pose_ms=63003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=15 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 71035383550,
+      "end_ns": 72755434581,
+      "text": "status ms=65013 series=1 running=1 adc=1 raw=3413 light_ms=64999 imu=1 angle_cdeg=0 pose_ms=65003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=16 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 72764290775,
+      "end_ns": 74500398081,
+      "text": "status ms=67013 series=1 running=1 adc=1 raw=3413 light_ms=66999 imu=1 angle_cdeg=0 pose_ms=67003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=17 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 74507311275,
+      "end_ns": 76226938331,
+      "text": "status ms=68013 series=1 running=1 adc=1 raw=3413 light_ms=67999 imu=1 angle_cdeg=0 pose_ms=68003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=17 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 76233270275,
+      "end_ns": 76433352956,
+      "text": "fault=imu bus=2 ms=69959"
+    },
+    {
+      "start_ns": 76441265900,
+      "end_ns": 78201316006,
+      "text": "status ms=70013 series=1 running=1 adc=1 raw=3413 light_ms=69999 imu=0 angle_cdeg=invalid pose_ms=69959 flags=26 points=2 overwritten=0 rx_lost=0 tx_lost=18 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 78208555450,
+      "end_ns": 78433311156,
+      "text": "probe=imu result=0 ms=70971"
+    },
+    {
+      "start_ns": 78441224350,
+      "end_ns": 78641306781,
+      "text": "fault=imu bus=2 ms=70998"
+    },
+    {
+      "start_ns": 78648545475,
+      "end_ns": 78873302181,
+      "text": "probe=imu result=0 ms=72011"
+    },
+    {
+      "start_ns": 78881215125,
+      "end_ns": 79081297806,
+      "text": "fault=imu bus=2 ms=72038"
+    },
+    {
+      "start_ns": 79088537250,
+      "end_ns": 80848586906,
+      "text": "status ms=73013 series=1 running=1 adc=1 raw=3413 light_ms=72999 imu=0 angle_cdeg=invalid pose_ms=72038 flags=26 points=2 overwritten=0 rx_lost=0 tx_lost=20 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 80856173850,
+      "end_ns": 81081256056,
+      "text": "probe=imu result=0 ms=73051"
+    },
+    {
+      "start_ns": 81088497250,
+      "end_ns": 81288578181,
+      "text": "fault=imu bus=2 ms=73078"
+    },
+    {
+      "start_ns": 81296164875,
+      "end_ns": 81521246831,
+      "text": "probe=imu result=0 ms=74091"
+    },
+    {
+      "start_ns": 81528481525,
+      "end_ns": 81728563956,
+      "text": "fault=imu bus=2 ms=74118"
+    },
+    {
+      "start_ns": 81736155650,
+      "end_ns": 81961237606,
+      "text": "probe=imu result=0 ms=75130"
+    },
+    {
+      "start_ns": 81968471300,
+      "end_ns": 83673202181,
+      "text": "status ms=76013 series=1 running=1 adc=1 raw=3413 light_ms=75999 imu=1 angle_cdeg=0 pose_ms=76003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=22 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 83681115125,
+      "end_ns": 85386737256,
+      "text": "status ms=78013 series=1 running=1 adc=1 raw=3413 light_ms=77999 imu=1 angle_cdeg=0 pose_ms=78003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=23 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 85393079450,
+      "end_ns": 87096130806,
+      "text": "status ms=79013 series=1 running=1 adc=1 raw=3413 light_ms=78999 imu=1 angle_cdeg=0 pose_ms=79003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=23 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 87106616525,
+      "end_ns": 88808415881,
+      "text": "status ms=81013 series=1 running=1 adc=1 raw=3413 light_ms=80999 imu=1 angle_cdeg=0 pose_ms=81003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=24 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 88816008075,
+      "end_ns": 90521059431,
+      "text": "status ms=83013 series=1 running=1 adc=1 raw=3413 light_ms=82999 imu=1 angle_cdeg=0 pose_ms=83003 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=25 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 90528293625,
+      "end_ns": 92233023756,
+      "text": "status ms=85013 series=1 running=1 adc=1 raw=3413 light_ms=84999 imu=1 angle_cdeg=0 pose_ms=85002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=26 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 92240936700,
+      "end_ns": 93946557581,
+      "text": "status ms=86013 series=1 running=1 adc=1 raw=3413 light_ms=85999 imu=1 angle_cdeg=0 pose_ms=86002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=26 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 93952901025,
+      "end_ns": 95655952381,
+      "text": "status ms=88013 series=1 running=1 adc=1 raw=3413 light_ms=87999 imu=1 angle_cdeg=0 pose_ms=88002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=27 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 95666435850,
+      "end_ns": 97368237706,
+      "text": "status ms=90013 series=1 running=1 adc=1 raw=3413 light_ms=89998 imu=1 angle_cdeg=0 pose_ms=90002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=28 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 97375830400,
+      "end_ns": 99080881531,
+      "text": "status ms=91013 series=1 running=1 adc=1 raw=3413 light_ms=90998 imu=1 angle_cdeg=0 pose_ms=91002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=28 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 99088111225,
+      "end_ns": 100792847106,
+      "text": "status ms=93013 series=1 running=1 adc=1 raw=3413 light_ms=92998 imu=1 angle_cdeg=0 pose_ms=93002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=29 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 100800760300,
+      "end_ns": 102506380706,
+      "text": "status ms=95013 series=1 running=1 adc=1 raw=3413 light_ms=94998 imu=1 angle_cdeg=0 pose_ms=95002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=30 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 102512724650,
+      "end_ns": 104215775781,
+      "text": "status ms=97013 series=1 running=1 adc=1 raw=3413 light_ms=96998 imu=1 angle_cdeg=0 pose_ms=97002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=31 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 104226259500,
+      "end_ns": 105928057831,
+      "text": "status ms=98013 series=1 running=1 adc=1 raw=3413 light_ms=97998 imu=1 angle_cdeg=0 pose_ms=98002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=31 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 105935649775,
+      "end_ns": 107655700581,
+      "text": "status ms=100013 series=1 running=1 adc=1 raw=3413 light_ms=99998 imu=1 angle_cdeg=0 pose_ms=100002 flags=0 points=2 overwritten=0 rx_lost=0 tx_lost=32 store=flash pending=1 committed=0 rejected=128 lost=1 failed=1"
+    },
+    {
+      "start_ns": 107666187550,
+      "end_ns": 109392664581,
+      "text": "status ms=102013 series=1 running=1 adc=1 raw=3413 light_ms=101998 imu=1 angle_cdeg=0 pose_ms=102002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=34 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 109400577525,
+      "end_ns": 111127948006,
+      "text": "status ms=103013 series=1 running=1 adc=1 raw=3413 light_ms=102998 imu=1 angle_cdeg=0 pose_ms=103002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=34 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 111135539450,
+      "end_ns": 112866166106,
+      "text": "status ms=105013 series=1 running=1 adc=1 raw=3413 light_ms=104998 imu=1 angle_cdeg=0 pose_ms=105002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=35 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 112872503800,
+      "end_ns": 114600553931,
+      "text": "status ms=107013 series=1 running=1 adc=1 raw=3413 light_ms=106998 imu=1 angle_cdeg=0 pose_ms=107002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=36 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 114607788875,
+      "end_ns": 116335517756,
+      "text": "status ms=109013 series=1 running=1 adc=1 raw=3413 light_ms=108998 imu=1 angle_cdeg=0 pose_ms=109002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=37 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 116346004975,
+      "end_ns": 118071490506,
+      "text": "status ms=110013 series=1 running=1 adc=1 raw=3413 light_ms=109998 imu=1 angle_cdeg=0 pose_ms=110002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=37 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 118079403450,
+      "end_ns": 119823397506,
+      "text": "status ms=112013 series=1 running=1 adc=1 raw=3413 light_ms=111998 imu=1 angle_cdeg=0 pose_ms=112002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=38 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 119831366950,
+      "end_ns": 121591417081,
+      "text": "status ms=114013 series=1 running=1 adc=1 raw=3413 light_ms=113998 imu=1 angle_cdeg=0 pose_ms=114002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=39 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 121599330025,
+      "end_ns": 123355375231,
+      "text": "status ms=116013 series=1 running=1 adc=1 raw=3413 light_ms=115998 imu=1 angle_cdeg=0 pose_ms=116002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=40 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 123365868950,
+      "end_ns": 125092339106,
+      "text": "status ms=117013 series=1 running=1 adc=1 raw=3413 light_ms=116998 imu=1 angle_cdeg=0 pose_ms=117002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=40 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 125100252300,
+      "end_ns": 125307666331,
+      "text": "fault=imu bus=2 ms=117938"
+    },
+    {
+      "start_ns": 125315247775,
+      "end_ns": 125547661081,
+      "text": "probe=imu result=0 ms=118950"
+    },
+    {
+      "start_ns": 125555242775,
+      "end_ns": 125765905606,
+      "text": "fault=imu bus=2 ms=118977"
+    },
+    {
+      "start_ns": 125772239050,
+      "end_ns": 126005899631,
+      "text": "probe=imu result=0 ms=119990"
+    },
+    {
+      "start_ns": 126012233075,
+      "end_ns": 127795282931,
+      "text": "status ms=120013 series=1 running=1 adc=1 raw=3413 light_ms=119998 imu=0 angle_cdeg=invalid pose_ms=118977 flags=26 points=3 overwritten=0 rx_lost=0 tx_lost=42 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 127805776400,
+      "end_ns": 128012278331,
+      "text": "fault=imu bus=2 ms=120017"
+    },
+    {
+      "start_ns": 128021370025,
+      "end_ns": 128252273306,
+      "text": "probe=imu result=0 ms=121030"
+    },
+    {
+      "start_ns": 128260186250,
+      "end_ns": 128467594031,
+      "text": "fault=imu bus=2 ms=121057"
+    },
+    {
+      "start_ns": 128475181975,
+      "end_ns": 128707588856,
+      "text": "probe=imu result=0 ms=122069"
+    },
+    {
+      "start_ns": 128715176800,
+      "end_ns": 128925836006,
+      "text": "fault=imu bus=2 ms=122097"
+    },
+    {
+      "start_ns": 128932172450,
+      "end_ns": 130715221906,
+      "text": "status ms=123013 series=1 running=1 adc=1 raw=3413 light_ms=122998 imu=0 angle_cdeg=invalid pose_ms=122097 flags=26 points=3 overwritten=0 rx_lost=0 tx_lost=44 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 130725705375,
+      "end_ns": 130955217056,
+      "text": "probe=imu result=0 ms=123109"
+    },
+    {
+      "start_ns": 130965701275,
+      "end_ns": 132692180781,
+      "text": "status ms=125013 series=1 running=1 adc=1 raw=3413 light_ms=124998 imu=1 angle_cdeg=0 pose_ms=125002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=45 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 132700093500,
+      "end_ns": 134427464906,
+      "text": "status ms=127013 series=1 running=1 adc=1 raw=3413 light_ms=126998 imu=1 angle_cdeg=0 pose_ms=127002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=46 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 134435057600,
+      "end_ns": 136165679606,
+      "text": "status ms=128013 series=1 running=1 adc=1 raw=3413 light_ms=127998 imu=1 angle_cdeg=0 pose_ms=128002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=46 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 136172021550,
+      "end_ns": 137900073131,
+      "text": "status ms=130013 series=1 running=1 adc=1 raw=3413 light_ms=129998 imu=1 angle_cdeg=0 pose_ms=130002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=47 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 137907306575,
+      "end_ns": 139635036206,
+      "text": "status ms=132013 series=1 running=1 adc=1 raw=3413 light_ms=131998 imu=1 angle_cdeg=0 pose_ms=132002 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=48 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 139645519175,
+      "end_ns": 141372000056,
+      "text": "status ms=134013 series=1 running=1 adc=1 raw=3413 light_ms=133998 imu=1 angle_cdeg=0 pose_ms=134001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=49 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 141379913000,
+      "end_ns": 143107284131,
+      "text": "status ms=135013 series=1 running=1 adc=1 raw=3413 light_ms=134998 imu=1 angle_cdeg=0 pose_ms=135001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=49 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 143114876825,
+      "end_ns": 144845498981,
+      "text": "status ms=137013 series=1 running=1 adc=1 raw=3413 light_ms=136997 imu=1 angle_cdeg=0 pose_ms=137001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=50 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 144851840675,
+      "end_ns": 146579891556,
+      "text": "status ms=139013 series=1 running=1 adc=1 raw=3413 light_ms=138997 imu=1 angle_cdeg=0 pose_ms=139001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=51 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 146587121500,
+      "end_ns": 148314855881,
+      "text": "status ms=141013 series=1 running=1 adc=1 raw=3413 light_ms=140997 imu=1 angle_cdeg=0 pose_ms=141001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=52 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 148325339850,
+      "end_ns": 150051821031,
+      "text": "status ms=142013 series=1 running=1 adc=1 raw=3413 light_ms=141997 imu=1 angle_cdeg=0 pose_ms=142001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=52 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 150059733975,
+      "end_ns": 151787101381,
+      "text": "status ms=144013 series=1 running=1 adc=1 raw=3413 light_ms=143997 imu=1 angle_cdeg=0 pose_ms=144001 flags=0 points=3 overwritten=0 rx_lost=0 tx_lost=53 store=flash pending=1 committed=0 rejected=128 lost=2 failed=1"
+    },
+    {
+      "start_ns": 151794697825,
+      "end_ns": 152651767456,
+      "text": "point seq=4 series=1 ms=145026 edge_ms=144996 raw=3413 angle_cdeg=0 flags=0 light_ms=145017 pose_ms=145001"
+    },
+    {
+      "start_ns": 152659680150,
+      "end_ns": 154387047106,
+      "text": "status ms=147013 series=1 running=1 adc=1 raw=3413 light_ms=146997 imu=1 angle_cdeg=0 pose_ms=147001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=55 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 154394640025,
+      "end_ns": 156125265106,
+      "text": "status ms=148013 series=1 running=1 adc=1 raw=3413 light_ms=147997 imu=1 angle_cdeg=0 pose_ms=148001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=55 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 156131603800,
+      "end_ns": 157859654831,
+      "text": "status ms=150013 series=1 running=1 adc=1 raw=3413 light_ms=149997 imu=1 angle_cdeg=0 pose_ms=150001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=56 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 157866889525,
+      "end_ns": 159599616581,
+      "text": "status ms=152013 series=1 running=1 adc=1 raw=3413 light_ms=151997 imu=1 angle_cdeg=0 pose_ms=152001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=57 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 159606852775,
+      "end_ns": 161339580656,
+      "text": "status ms=154013 series=1 running=1 adc=1 raw=3413 light_ms=153997 imu=1 angle_cdeg=0 pose_ms=154001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=58 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 161346814850,
+      "end_ns": 163079544006,
+      "text": "status ms=155013 series=1 running=1 adc=1 raw=3413 light_ms=154997 imu=1 angle_cdeg=0 pose_ms=155001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=58 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 163086781200,
+      "end_ns": 164819507831,
+      "text": "status ms=157013 series=1 running=1 adc=1 raw=3413 light_ms=156997 imu=1 angle_cdeg=0 pose_ms=157001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=59 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 164826743275,
+      "end_ns": 166558480256,
+      "text": "status ms=159013 series=1 running=1 adc=1 raw=3413 light_ms=158997 imu=1 angle_cdeg=0 pose_ms=159001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=60 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 166565393200,
+      "end_ns": 168325443331,
+      "text": "status ms=161013 series=1 running=1 adc=1 raw=3413 light_ms=160997 imu=1 angle_cdeg=0 pose_ms=161001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=61 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 168333356525,
+      "end_ns": 170093401581,
+      "text": "status ms=162013 series=1 running=1 adc=1 raw=3413 light_ms=161997 imu=1 angle_cdeg=0 pose_ms=162001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=61 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 170102602525,
+      "end_ns": 171844945081,
+      "text": "status ms=164013 series=1 running=1 adc=1 raw=3413 light_ms=163997 imu=1 angle_cdeg=0 pose_ms=164001 flags=0 points=4 overwritten=0 rx_lost=0 tx_lost=62 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 171851278275,
+      "end_ns": 172080360206,
+      "text": "fault=imu bus=2 ms=165937"
+    },
+    {
+      "start_ns": 172090273150,
+      "end_ns": 174644886781,
+      "text": "status ms=166013 series=1 running=1 adc=1 raw=3413 light_ms=165997 imu=0 angle_cdeg=invalid pose_ms=165937 flags=26 points=4 overwritten=0 rx_lost=0 tx_lost=63 store=flash pending=1 committed=0 rejected=128 lost=3 failed=1"
+    },
+    {
+      "start_ns": 174655219725,
+      "end_ns": 174986624631,
+      "text": "probe=imu result=0 ms=166949"
+    },
+    {
+      "start_ns": 174998213325,
+      "end_ns": 175378291531,
+      "text": "fault=imu bus=2 ms=166976"
+    },
+    {
+      "start_ns": 175391204475,
+      "end_ns": 175826509956,
+      "text": "probe=imu result=0 ms=167989"
+    },
+    {
+      "start_ns": 175844672425,
+      "end_ns": 176244944156,
+      "text": "fault=imu bus=2 ms=168016"
+    }
+  ]
+}

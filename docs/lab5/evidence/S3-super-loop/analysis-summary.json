@@ -1,0 +1,87 @@
+{
+  "folder": "lab3-short-20261125",
+  "fatal": [],
+  "exports": {
+    "count": 305,
+    "last": {
+      "rows": 64,
+      "overwritten": 16,
+      "rejected_pairs": 0,
+      "crc32": "3d340cec",
+      "series": [
+        1
+      ]
+    },
+    "all_crc_valid": true
+  },
+  "button": {
+    "inputs": 80,
+    "outputs": 80,
+    "paired": 80,
+    "latency_ms": {
+      "n": 80,
+      "min": 29.250675,
+      "avg": 32.05724875,
+      "max": 40.9718
+    }
+  },
+  "measure": [
+    {
+      "us": 67092000,
+      "elapsed_us": 66020000,
+      "busy_us": 6867000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 1336,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 0,
+      "hal_ms": 67092,
+      "resolution_us": 1000
+    },
+    {
+      "us": 114181000,
+      "elapsed_us": 45107000,
+      "busy_us": 29416000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 1408,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 0,
+      "hal_ms": 114181,
+      "resolution_us": 1000
+    },
+    {
+      "us": 134137000,
+      "elapsed_us": 65063000,
+      "busy_us": 33734000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 1408,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 77,
+      "hal_ms": 134137,
+      "resolution_us": 1000
+    },
+    {
+      "us": 138141000,
+      "elapsed_us": 69067000,
+      "busy_us": 34169000,
+      "missed_adc": 0,
+      "missed_imu": 0,
+      "stack": 1408,
+      "heap": 0,
+      "period_ms": 20,
+      "rx_lost": 0,
+      "tx_lost": 77,
+      "hal_ms": 138142,
+      "resolution_us": 1000
+    }
+  ],
+  "tasks": []
+}

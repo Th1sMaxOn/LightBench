@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "scope": "Same mixed diagnostic with no-strict-aliasing; not product",
+  "expected": "DIAG_DONE35000ms",
+  "actual": "DIAG_FATAL mode=1 module=qf_mem id=450 ms=1036 attempts=1029 drop=3 light=1026 bench=1026",
+  "elf_sha256": "b2d9e89de1ae8033a4868032c1aeac436b56fb95eb6b9cb93293d4142f20cada",
+  "conclusion": "Disabling strict aliasing did not remove the failure; aliasing is not established as the sole cause. Differentfailuretiming is notproof ofcausality."
+}
